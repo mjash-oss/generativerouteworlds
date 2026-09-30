@@ -1,0 +1,15 @@
+{
+  "name": "Popmem.Application",
+  "references": [
+    "Popmem.Domain"
+  ],
+  "noEngineReferences": true,
+  "autoReferenced": true,
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "Newtonsoft.Json.dll"
+  ],
+  "defineConstraints": [],
+  "versionDefines": []
+}
