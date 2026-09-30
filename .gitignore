@@ -1,0 +1,16 @@
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+.vs/
+.idea/
+**/bin/
+**/obj/
+**/__pycache__/
+*.pyc
+*.csproj.user
+.DS_Store
+local-results/
+*.sln
