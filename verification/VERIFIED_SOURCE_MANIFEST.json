@@ -1,0 +1,481 @@
+{
+  "scope": "Bytes present during final independent artifact checks and unavailable-tool attempts; NOT a compiled-source claim",
+  "files": [
+    {
+      "path": "Assets/Popmem.meta",
+      "sha256": "79834953ff096f0a52c51c9e20628021cdc4a81d9db45b3cbd2819c4ca98f3e6"
+    },
+    {
+      "path": "Assets/Popmem/Application.meta",
+      "sha256": "e48cbb0ccd67c0b7ceccf7909ea9b9137ffef29b01b0bb7d9dd698cb54732218"
+    },
+    {
+      "path": "Assets/Popmem/Application/FileStateStore.cs",
+      "sha256": "444b097a3f779eeedb5b04adafbe567631fb902cb32a65c159b8baee4ccac546"
+    },
+    {
+      "path": "Assets/Popmem/Application/FileStateStore.cs.meta",
+      "sha256": "b2c8678c97b685cbd4713bb6be3e69b527d7d6f59c3ed72ee28138146353d1f7"
+    },
+    {
+      "path": "Assets/Popmem/Application/JsonRecords.cs",
+      "sha256": "b83c14fa2fbb50057b3dc44ec533d1d0679c96d2a664b889d0d607475d1f4bf2"
+    },
+    {
+      "path": "Assets/Popmem/Application/JsonRecords.cs.meta",
+      "sha256": "8e29f19155d06a28780da0c602ddf30798f12a1c6ccb59be801faada7b0d9caf"
+    },
+    {
+      "path": "Assets/Popmem/Application/LaunchSettings.cs",
+      "sha256": "db7b831d6f7f12cf4b26d4ea6cb01cb59e905852bd9c5dae47d3aea6b67ca078"
+    },
+    {
+      "path": "Assets/Popmem/Application/LaunchSettings.cs.meta",
+      "sha256": "2d678b5ca1a87b199e455715b03fb436b490daca33217d721b06f6f1bcb29257"
+    },
+    {
+      "path": "Assets/Popmem/Application/OutboxAndTelemetry.cs",
+      "sha256": "02521a2aee52a32132e4d794e18c31f45e0cf6039970afe0fcff26a7ed7e382e"
+    },
+    {
+      "path": "Assets/Popmem/Application/OutboxAndTelemetry.cs.meta",
+      "sha256": "6ae2b3b884de2d7bac8fd7be02463aa7c06051ca3ae2371d3112c2a6e164de78"
+    },
+    {
+      "path": "Assets/Popmem/Application/Popmem.Application.asmdef",
+      "sha256": "dd0c704e6bde8d3595ce18e87726b34a63a51fd4da7e0b7087318691223a7058"
+    },
+    {
+      "path": "Assets/Popmem/Application/Popmem.Application.asmdef.meta",
+      "sha256": "ad2e608568364a2e3762daa8dd8c2d80697de2b6f2b75adb91f19dde62e3811d"
+    },
+    {
+      "path": "Assets/Popmem/Application/Ports.cs",
+      "sha256": "3ec2cd44a7eef3788e04aebab9c931ff8861e59b7a192edeeefe6b40dc54f7c3"
+    },
+    {
+      "path": "Assets/Popmem/Application/Ports.cs.meta",
+      "sha256": "a508df7766085005051b1cd33393d6cb58736aeb34a21a7b378a2445405e376b"
+    },
+    {
+      "path": "Assets/Popmem/Application/SessionApplication.cs",
+      "sha256": "d08f980ba149cab53060ea6177dcd11a41375f864d9f7a20704b6fd90fd45deb"
+    },
+    {
+      "path": "Assets/Popmem/Application/SessionApplication.cs.meta",
+      "sha256": "2a08ecfec7ed910c139910ec4ba3d28ce58e6c9d3e2549900c4dc88354c903dd"
+    },
+    {
+      "path": "Assets/Popmem/Application/StateValidation.cs",
+      "sha256": "c72e3cdf11038132e478030f09e3b1671efeab3e897bf694626ac94eaccf2ecb"
+    },
+    {
+      "path": "Assets/Popmem/Application/StateValidation.cs.meta",
+      "sha256": "ae61a94b1f488885edf446686843d11e530190bb84a19b285b2dccf12559bbe9"
+    },
+    {
+      "path": "Assets/Popmem/Domain.meta",
+      "sha256": "ed37eeaa9e821e158b54895a5bf4eb556af4a2d8d6beba7ae0be87818f01f0a5"
+    },
+    {
+      "path": "Assets/Popmem/Domain/Contracts.cs",
+      "sha256": "a923764d29c8c83cc2a2d476b92cb3c24dbb2f820d50a2ee5cb97f20281cb05a"
+    },
+    {
+      "path": "Assets/Popmem/Domain/Contracts.cs.meta",
+      "sha256": "9ad3090e5df9146ea294c502d5460ee1acd9f0074a39d7d4b53795b4ac9da71d"
+    },
+    {
+      "path": "Assets/Popmem/Domain/Determinism.cs",
+      "sha256": "f9e696da62c8cc6cb0db1673bef5280eaf164fa71078b822e59ea988f6cd9370"
+    },
+    {
+      "path": "Assets/Popmem/Domain/Determinism.cs.meta",
+      "sha256": "ab65431350966988451d45d80720588dcd05c00e2e3691107adc1087f810be62"
+    },
+    {
+      "path": "Assets/Popmem/Domain/FixtureWorld.cs",
+      "sha256": "72fe1a9d0428403f6c933bc19d4f91dd0dfdaed6fab24ed8d1bf676b034bd34e"
+    },
+    {
+      "path": "Assets/Popmem/Domain/FixtureWorld.cs.meta",
+      "sha256": "f9c7bd99487f8f0dc5040e835601088a68a2f2056658827721dda323adf970ce"
+    },
+    {
+      "path": "Assets/Popmem/Domain/Popmem.Domain.asmdef",
+      "sha256": "377924e132719a927affaa73e6ad56f2100ee5d6e00761856ee51a4998a77770"
+    },
+    {
+      "path": "Assets/Popmem/Domain/Popmem.Domain.asmdef.meta",
+      "sha256": "e351c358f24c8a6bc555d1ead5105422b8896b837bcdb0900c06fb736c706373"
+    },
+    {
+      "path": "Assets/Popmem/Domain/Records.cs",
+      "sha256": "f8149af87e91123689b0ed29f91f9d7028c059b829972c92bcb143c8afb2ca4f"
+    },
+    {
+      "path": "Assets/Popmem/Domain/Records.cs.meta",
+      "sha256": "6e1002b46d806cd315fc60a32b54e0cb8e1dfdcda5ed993d640142aa5bf8b431"
+    },
+    {
+      "path": "Assets/Popmem/Domain/Reducers.cs",
+      "sha256": "6a2845ccae5f6d2b5699c14f56b42296f812fb565619591c63939da20ef8ad82"
+    },
+    {
+      "path": "Assets/Popmem/Domain/Reducers.cs.meta",
+      "sha256": "7a0f2fd69d9941e757448b119521a1ac45c366d19e23c3630afeb223db26feef"
+    },
+    {
+      "path": "Assets/Popmem/Editor.meta",
+      "sha256": "d711a647b85a4769fc0c84d1cb415cd26df683190ea31597b373eb0c418f3536"
+    },
+    {
+      "path": "Assets/Popmem/Editor/CandidateBuild.cs",
+      "sha256": "6010b5fc7297a48c2e2766ffd8ca11021ec38dff97d340b3ff94a2434ebea2fa"
+    },
+    {
+      "path": "Assets/Popmem/Editor/CandidateBuild.cs.meta",
+      "sha256": "ee9472264db40e808c2ffb7b95b1a6f5ba25b9c54546c602e9bff39eb5820c94"
+    },
+    {
+      "path": "Assets/Popmem/Editor/Popmem.Editor.asmdef",
+      "sha256": "d3ff6e95a79802bd6f5ce133b494860c7a6e1c4898f915a3c2d4206dce0b2aa8"
+    },
+    {
+      "path": "Assets/Popmem/Editor/Popmem.Editor.asmdef.meta",
+      "sha256": "bf418a1bfba140b0b7fff5fa13a6ceac659f39fe41740181048d71ceb2932714"
+    },
+    {
+      "path": "Assets/Popmem/Resources.meta",
+      "sha256": "b685f736e95ab13e4dc2c56d2e0e40b512c78a5321ca06974c60a5149ef58b2c"
+    },
+    {
+      "path": "Assets/Popmem/Resources/FixtureInput.inputactions",
+      "sha256": "68607b1a74e33c947d4fb667f269732f7c35e8fb958363c8a7c1b8f522a18bf6"
+    },
+    {
+      "path": "Assets/Popmem/Resources/FixtureInput.inputactions.meta",
+      "sha256": "a5909c4cfb49e39e2662acf41d63de685fc7ffd4981e5ee599a048e01903aaab"
+    },
+    {
+      "path": "Assets/Popmem/Resources/FixtureStamp.json",
+      "sha256": "1a2011afbe9a393f4fa7fb61c40edb6c160a7350de9b92e2803ccf7ff003da0f"
+    },
+    {
+      "path": "Assets/Popmem/Resources/FixtureStamp.json.meta",
+      "sha256": "e343eb0da3f2cb167be8cb62a89fbd67ea6be6e9319530f9604f8ad2eaf8cf77"
+    },
+    {
+      "path": "Assets/Popmem/Resources/FixtureTheme.tss",
+      "sha256": "682e2b1c6cc1d6e332c15f56c840f7d8282cb1e5bc627eb6664580352a752fda"
+    },
+    {
+      "path": "Assets/Popmem/Resources/FixtureTheme.tss.meta",
+      "sha256": "f9b62e5f787119bc976878c809edd5801812cb381d4f7ad621f2d228f1250f84"
+    },
+    {
+      "path": "Assets/Popmem/Resources/FixtureUI.uss",
+      "sha256": "13066e1e71aae64e101e2c49316362152946176e248a334a9c777bd761eb7d74"
+    },
+    {
+      "path": "Assets/Popmem/Resources/FixtureUI.uss.meta",
+      "sha256": "238a2694247cac143afac8ff5d1de103adb4601f41f1790d336bf42a4058cc48"
+    },
+    {
+      "path": "Assets/Popmem/Resources/FixtureUI.uxml",
+      "sha256": "cbed7df972c96cb66d48b69556ad9e3a36d910a7a8b0f1304e95c4fa8fe7d5bc"
+    },
+    {
+      "path": "Assets/Popmem/Resources/FixtureUI.uxml.meta",
+      "sha256": "ebaec2ad416d94c6d409f83fe39236eddfd82427cf5e467de2f233ac26ae9199"
+    },
+    {
+      "path": "Assets/Popmem/Scenes.meta",
+      "sha256": "2b7f97fff0ed8e93231000d621296f96d6b643783bf80af2ef64e24cba874273"
+    },
+    {
+      "path": "Assets/Popmem/Scenes/Fixture.unity",
+      "sha256": "e99707cf91c2fb808980a1067432d7ff81eb924a579c5e641e5c3f30b6bbcb35"
+    },
+    {
+      "path": "Assets/Popmem/Scenes/Fixture.unity.meta",
+      "sha256": "02559075ce4b9935dd4f1c9000b216e0b5fa671a569a7ce9b3122313d1acc5fa"
+    },
+    {
+      "path": "Assets/Popmem/Scenes/Launch.unity",
+      "sha256": "f98c8c15016189f461d8e662bdb7fc08ddc6fa5c09eb2bc0c6859cfe5d45ff3a"
+    },
+    {
+      "path": "Assets/Popmem/Scenes/Launch.unity.meta",
+      "sha256": "2d099bdaf2931fe4d498deee0f89e1f6dab1c9c7e0ad42f34ab5fb812fc5036f"
+    },
+    {
+      "path": "Assets/Popmem/Tests.meta",
+      "sha256": "e52fa44b1af2c708dcebe5febc65353b56a58e43e748408be1b39b42f59c00e7"
+    },
+    {
+      "path": "Assets/Popmem/Tests/EditMode.meta",
+      "sha256": "9ca680de4eecc14aeacb0875b5b23138d237499c27b6c6febab6e25d2a9e0b53"
+    },
+    {
+      "path": "Assets/Popmem/Tests/EditMode/ApplicationAndAssayTests.cs",
+      "sha256": "8de814ae9309b508abebab9944633cbcf1fa3ca9a50b121c396750546aa2dffb"
+    },
+    {
+      "path": "Assets/Popmem/Tests/EditMode/ApplicationAndAssayTests.cs.meta",
+      "sha256": "a4dcc226d405460483dabcea19ae5483c17767e3a18824f28ae3646f8db113c9"
+    },
+    {
+      "path": "Assets/Popmem/Tests/EditMode/DeterminismTests.cs",
+      "sha256": "2c590d707ebd49cebe0fe528bc34491ab347000926c2b1ddd3fe1c16553cc7ba"
+    },
+    {
+      "path": "Assets/Popmem/Tests/EditMode/DeterminismTests.cs.meta",
+      "sha256": "16c3ec37ad99bcc0729ff01483537792c3ec8c1745e42b4aacad36bffa26f6bd"
+    },
+    {
+      "path": "Assets/Popmem/Tests/EditMode/IntegrationEdgeTests.cs",
+      "sha256": "156faf32e70ba6bd29d8d2ca2f5de8f1917b0df31151e17d8b7085df01d8d358"
+    },
+    {
+      "path": "Assets/Popmem/Tests/EditMode/IntegrationEdgeTests.cs.meta",
+      "sha256": "874b65951733d7f400b3ff80b8b49dfba54872025c67e502ccdefc503da11079"
+    },
+    {
+      "path": "Assets/Popmem/Tests/EditMode/Popmem.Tests.EditMode.asmdef",
+      "sha256": "192401c26c85e85463df54ab7cefff14f1b286f7a445453bca92470003b7f4e0"
+    },
+    {
+      "path": "Assets/Popmem/Tests/EditMode/Popmem.Tests.EditMode.asmdef.meta",
+      "sha256": "cf7a8d7dc978acbc242fffac0fb9913d551a15c14ffa638796db809a4b0395a3"
+    },
+    {
+      "path": "Assets/Popmem/Tests/EditMode/RouteAndReducerTests.cs",
+      "sha256": "baea520c5926b2d20b4ad11109439fa4a567758f0cecb839b377a175a9785dd5"
+    },
+    {
+      "path": "Assets/Popmem/Tests/EditMode/RouteAndReducerTests.cs.meta",
+      "sha256": "3f8ccd698b92d75b262cef2837b470506c08c89426440f5f31090ca37e56b87a"
+    },
+    {
+      "path": "Assets/Popmem/Tests/EditMode/StorageAndOutboxTests.cs",
+      "sha256": "96dd430bff29076421abab3ad9de310e01938368519ab3dc303391dbde7e7b56"
+    },
+    {
+      "path": "Assets/Popmem/Tests/EditMode/StorageAndOutboxTests.cs.meta",
+      "sha256": "b0ee61f3a1b4b7678b40b73d3bd6b2909f6368fe22f7dce542792d90f968dd84"
+    },
+    {
+      "path": "Assets/Popmem/Tests/EditMode/TestSupport.cs",
+      "sha256": "9527af097e6fb192e76e64f78d9ac3c8f1c08ec34043ad712927efa599accf26"
+    },
+    {
+      "path": "Assets/Popmem/Tests/EditMode/TestSupport.cs.meta",
+      "sha256": "b1021340dbbb44d2c4552f687476e1c392d2e028793bfb31d6c52c8627b30260"
+    },
+    {
+      "path": "Assets/Popmem/Tests/PlayMode.meta",
+      "sha256": "73a4cf6725eecae4a2a59bab278e4570639578948537dcc32b8462be9c2199f3"
+    },
+    {
+      "path": "Assets/Popmem/Tests/PlayMode/NativeFixtureTests.cs",
+      "sha256": "6502141cd430d235ee8c3617bc3445771d18514ff6e09c0ed8532f7f49f668c8"
+    },
+    {
+      "path": "Assets/Popmem/Tests/PlayMode/NativeFixtureTests.cs.meta",
+      "sha256": "f83c017405c4efc8096706a739068c79a4b90cfd209d95798414c9d7eb7a568d"
+    },
+    {
+      "path": "Assets/Popmem/Tests/PlayMode/Popmem.Tests.PlayMode.asmdef",
+      "sha256": "e297be35e7713720d7184ff5ec2fe53e50f28370ad74b519f0689b8f3fa6c132"
+    },
+    {
+      "path": "Assets/Popmem/Tests/PlayMode/Popmem.Tests.PlayMode.asmdef.meta",
+      "sha256": "a0539bf746a7db9e4f230960fbd3e4b79fd9a4b4dfe13af02ec1aa87a3cff4f0"
+    },
+    {
+      "path": "Assets/Popmem/UnityAdapters.meta",
+      "sha256": "7251f11fa1de3fab9b76a5129334570487468ec0f1ecd8e657bc411fc62fe00f"
+    },
+    {
+      "path": "Assets/Popmem/UnityAdapters/BootstrapRoot.cs",
+      "sha256": "36478ddf57c7d5d9e4a27f37cfecf6640cfcb24c8bdfd3269fcc628b17e6593d"
+    },
+    {
+      "path": "Assets/Popmem/UnityAdapters/BootstrapRoot.cs.meta",
+      "sha256": "7e2a8517b34978dc50374777c9787f8f470b3c69d4ecd1fd0fd5eb11b2bb9145"
+    },
+    {
+      "path": "Assets/Popmem/UnityAdapters/CubeSignalView.cs",
+      "sha256": "5228f7785195035d460b61b879fee54d45496434ac29794411e907b4ac73e4a3"
+    },
+    {
+      "path": "Assets/Popmem/UnityAdapters/CubeSignalView.cs.meta",
+      "sha256": "6a7c304153c178864acb77201db0cdecaac27e19907bfcbbc146bd5bc09ee517"
+    },
+    {
+      "path": "Assets/Popmem/UnityAdapters/DummyKinematicMover.cs",
+      "sha256": "f3b44bbba3a59b8142f295315498e8eac1987a32b25bb1c4ea25834a60892a94"
+    },
+    {
+      "path": "Assets/Popmem/UnityAdapters/DummyKinematicMover.cs.meta",
+      "sha256": "56bebc0502de231ad0fedbbd806c0e785eb07704d2301e6c0a332b1ad435cc4f"
+    },
+    {
+      "path": "Assets/Popmem/UnityAdapters/FixedFixture.cs",
+      "sha256": "9a0ec481bf546dc81f3c83c51dee548fd97c4061735fc693e16624e04d992428"
+    },
+    {
+      "path": "Assets/Popmem/UnityAdapters/FixedFixture.cs.meta",
+      "sha256": "2c0a2b40c8fa5db08e235381e9ad71e1ab933cb7506984017f2e99ec85c2a0b3"
+    },
+    {
+      "path": "Assets/Popmem/UnityAdapters/FixturePresenter.cs",
+      "sha256": "74a3b99f3c217591d22e0fbc9dd0812c4992309c5a026de65f792d6f9ddf9d43"
+    },
+    {
+      "path": "Assets/Popmem/UnityAdapters/FixturePresenter.cs.meta",
+      "sha256": "45e43a981d88deca4c47ee21b44c7be28265cfc606b5560b746965e20bba0bd5"
+    },
+    {
+      "path": "Assets/Popmem/UnityAdapters/IFixtureHost.cs",
+      "sha256": "b54c05e2b4e3e0eb4df0ebea53fada63173fde1cf8d7e3182b22a95af9931eb5"
+    },
+    {
+      "path": "Assets/Popmem/UnityAdapters/IFixtureHost.cs.meta",
+      "sha256": "98e914a7efd1b8b2be54b32734e1a1a960dfbccf6774ad624293dbd8b3b13163"
+    },
+    {
+      "path": "Assets/Popmem/UnityAdapters/NativeInputAndMovement.cs",
+      "sha256": "d7e2a92a8e9169c270e309084d7142c4c7fe078dccc0063dd3fc9abc73e54dc7"
+    },
+    {
+      "path": "Assets/Popmem/UnityAdapters/NativeInputAndMovement.cs.meta",
+      "sha256": "daa99985cdf430f2599111923ba5d3742af509b574ab30d9004cd7c2e4052a6e"
+    },
+    {
+      "path": "Assets/Popmem/UnityAdapters/NativePulseExecutor.cs",
+      "sha256": "63c62582d93d98219a13f9b920d48c3ff1b23b86b3abd165a2d8418564156e0d"
+    },
+    {
+      "path": "Assets/Popmem/UnityAdapters/NativePulseExecutor.cs.meta",
+      "sha256": "f014ea73dec8618a87fbc8de15fc8596e4f5a1b8bd7b8b7f766ea51e65fef15c"
+    },
+    {
+      "path": "Assets/Popmem/UnityAdapters/NativeSceneProvider.cs",
+      "sha256": "a8df01b8fae17a79a4d1c012a2c7f235eced8992327ec540ab3a3f85885ff5a2"
+    },
+    {
+      "path": "Assets/Popmem/UnityAdapters/NativeSceneProvider.cs.meta",
+      "sha256": "3a89fc1a032775f83410ee9e82627f7f501aa7484a389430add99c86b0b11190"
+    },
+    {
+      "path": "Assets/Popmem/UnityAdapters/Popmem.UnityAdapters.asmdef",
+      "sha256": "eefdaee460562a7898dc9519648fd14c1c22c8d2ed1f1b1396fe6e936d4674eb"
+    },
+    {
+      "path": "Assets/Popmem/UnityAdapters/Popmem.UnityAdapters.asmdef.meta",
+      "sha256": "8f9740f60be10ecb9987bf97d557f2f906851a2076b19ef2ab441fce3a9da628"
+    },
+    {
+      "path": "Assets/Popmem/UnityAdapters/PrimitiveObjectView.cs",
+      "sha256": "c26f6b757cbf817686599214ba8f631d0dcfb68c844eb93f83e64cb9ca027b78"
+    },
+    {
+      "path": "Assets/Popmem/UnityAdapters/PrimitiveObjectView.cs.meta",
+      "sha256": "702cecac7c6cfd2f91d1b1fab69dcc1f53035742ca821afa201f09f3821df9ca"
+    },
+    {
+      "path": "Assets/Popmem/link.xml",
+      "sha256": "b79387a941e3dd73929e2f299d27bde1424695312c3410dffe088abe36330c94"
+    },
+    {
+      "path": "Assets/Popmem/link.xml.meta",
+      "sha256": "a88f42dc196e6a4c49b71a64fc28df50d7a2993485a577af820863e43e44e21b"
+    },
+    {
+      "path": "Packages/manifest.json",
+      "sha256": "e5688b88aba92fb01c241033702ffb6977fbbeb1ad71047d0348c99f7c11d183"
+    },
+    {
+      "path": "Packages/packages-lock.json",
+      "sha256": "6f7d8b45d85fad30b428d499c70d423bde641d9f6deca9d33a778e9ea54c5b99"
+    },
+    {
+      "path": "ProjectSettings/EditorBuildSettings.asset",
+      "sha256": "93708d2014949b848bd8420c753b350cd189ff16dd0b0d2242864b6c41a9d0b9"
+    },
+    {
+      "path": "ProjectSettings/GraphicsSettings.asset",
+      "sha256": "b50de8543bceb6c9712afb53b345f80e5ddeaf8ce2639211bce72f7c777a03c3"
+    },
+    {
+      "path": "ProjectSettings/ProjectSettings.asset",
+      "sha256": "afd192c1ca0974257578c048a4b2c1378dfa1afcb44aa5a0ffab0829782745a5"
+    },
+    {
+      "path": "ProjectSettings/ProjectVersion.txt",
+      "sha256": "f55357417191efac9dcba2068adf2a05ab76ec0de30eae3402c257669e98b75e"
+    },
+    {
+      "path": "golden/SHA256SUMS",
+      "sha256": "8d9ba6396fc151617a69bb1480b497e778790ac059778eb4f0f3a71c535d28f5"
+    },
+    {
+      "path": "golden/assay-1-v1.json",
+      "sha256": "ae5d9350a0c1225e134123a56c37f4a804c0fcd648b84e28f6fb426e4e010a5e"
+    },
+    {
+      "path": "golden/seed-ledger-qa-001.json",
+      "sha256": "afca40bf869437eb6243fcc4abd519a669e2b4094d59959d9611bcd7bc6884a3"
+    },
+    {
+      "path": "golden/seed-vectors.json",
+      "sha256": "552613771a5d4ea2f1b38df5eef32b4acff715effd4f73f79aa5a7ea4791ef46"
+    },
+    {
+      "path": "oracles/golden_reference.py",
+      "sha256": "4a6d19675c524bbe90aa8b2140d227b43f48e711dcdd1fd11552756198340680"
+    },
+    {
+      "path": "oracles/record_checks.py",
+      "sha256": "1683835c7b68663f3cecdb46cc8e4e15a2d7fba266bc35962b0c4264f8704677"
+    },
+    {
+      "path": "oracles/test_artifacts.py",
+      "sha256": "e913b2799eb0f3c551267e1235170663366a79a44e6afb2aa35737f6a833889d"
+    },
+    {
+      "path": "scripts/capture_environment.py",
+      "sha256": "d344dca7bef63e65c51e405861b1d03fcac8157b91dac5e9d695254015bc8523"
+    },
+    {
+      "path": "scripts/mutation_campaign.py",
+      "sha256": "87405e4b093fa8fdd90d2765dd36c44f7b92fcdb22d01488ffdd1c8b6722fbe1"
+    },
+    {
+      "path": "scripts/oracle_evidence.py",
+      "sha256": "dedab3a9017bbe510c0dcc4e13c55df0880c856905134d1461f061dcf6aff5df"
+    },
+    {
+      "path": "scripts/run.ps1",
+      "sha256": "1ad35bfe5052ab57f6fe6b95614b5f0c9b49a5711c842c913cc01e5247be414e"
+    },
+    {
+      "path": "scripts/run.sh",
+      "sha256": "eb0383cbfaee74c8403c667a11b2a98a36071dc0bbe961b06627eb5fb5beef3e"
+    },
+    {
+      "path": "scripts/verify.py",
+      "sha256": "ac245bbb1ef179403c1ab2038c00c4e436112a6c50a1ddfb9ec5c0f1d4dedf3d"
+    },
+    {
+      "path": "tools/ManagedTests/Popmem.ManagedTests.csproj",
+      "sha256": "37b4b90e2e2e2bcfaa6d309bf9154c52d1d98f5fdd8da503f1856be15d50c2c2"
+    },
+    {
+      "path": "tools/author_examples.py",
+      "sha256": "87338db80fd914213374b8d932e40605a4bc805326cebaaeb4dc4f6286a3dbf5"
+    }
+  ]
+}

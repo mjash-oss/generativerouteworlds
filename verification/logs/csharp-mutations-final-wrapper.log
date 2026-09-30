@@ -1,0 +1,36 @@
+Actual command: ["/opt/pyvenv/bin/python", "/mnt/data/popmem-astra-candidate/scripts/mutation_campaign.py", "--out", "/mnt/data/popmem-astra-candidate/verification/logs/csharp-mutations-attempt-final"]
+{
+  "scope": "real C# mutation campaign, not source-pattern inspection",
+  "utc": "2026-09-30T06:18:20.832613+00:00",
+  "status": "NOT_RUN",
+  "mutants": [
+    {
+      "id": "class-appearance-coupling",
+      "test": "Popmem.Tests.DeterminismTests.AppearanceChangesDoNotMoveOtherStreams",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "missing-response-submission",
+      "test": "Popmem.Tests.ApplicationAndAssayTests.MissingFourthSubmissionPreventsCompletion",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "duplicate-fare",
+      "test": "Popmem.Tests.ApplicationAndAssayTests.CompletionReducerRejectsDuplicateFare",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "accept-corrupt-checkpoint",
+      "test": "Popmem.Tests.StorageAndOutboxTests.CorruptCheckpointCannotBeAccepted",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "acknowledge-wrong-hash",
+      "test": "Popmem.Tests.StorageAndOutboxTests.MismatchedAcknowledgementRemainsPending",
+      "status": "NOT_RUN"
+    }
+  ],
+  "reason": "Unity executable absent; zero baseline or mutant tests executed, zero kill claims"
+}
+
+exit_code=77

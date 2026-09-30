@@ -1,0 +1,8 @@
+Public tool/package host reachability check; not a research endpoint; no credentials.
+2026-09-30T05:57:14Z
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0curl: (6) Could not resolve host: packages.unity.com
+curl_exit_code=6
+Installed compiler/editor discovery (known system roots):
+find_exit_code=0

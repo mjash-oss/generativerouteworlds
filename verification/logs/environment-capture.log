@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "captured_utc": "2026-09-30T05:57:14.510913+00:00",
+  "platform": "Linux-6.18.44-x86_64-with-glibc2.41",
+  "machine": "x86_64",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "display_present": true,
+  "commands": [
+    {
+      "requested": [
+        "uname",
+        "-a"
+      ],
+      "resolved": "/usr/bin/uname",
+      "status": "EXECUTED",
+      "exit_code": 0,
+      "output": "Linux 27ea7603a045 6.18.44 #1 SMP Sat Sep 26 20:02:31 UTC 2026 x86_64 GNU/Linux\n"
+    },
+    {
+      "requested": [
+        "git",
+        "--version"
+      ],
+      "resolved": "/usr/bin/git",
+      "status": "EXECUTED",
+      "exit_code": 0,
+      "output": "git version 2.47.3\n"
+    },
+    {
+      "requested": [
+        "python3",
+        "--version"
+      ],
+      "resolved": "/opt/pyvenv/bin/python3",
+      "status": "EXECUTED",
+      "exit_code": 0,
+      "output": "Python 3.13.5\n"
+    },
+    {
+      "requested": [
+        "node",
+        "--version"
+      ],
+      "resolved": "/opt/nvm/versions/node/v22.16.0/bin/node",
+      "status": "EXECUTED",
+      "exit_code": 0,
+      "output": "v22.16.0\n"
+    },
+    {
+      "requested": [
+        "dotnet",
+        "--info"
+      ],
+      "resolved": null,
+      "status": "NOT_FOUND",
+      "exit_code": null,
+      "output": "No process started"
+    },
+    {
+      "requested": [
+        "mono",
+        "--version"
+      ],
+      "resolved": null,
+      "status": "NOT_FOUND",
+      "exit_code": null,
+      "output": "No process started"
+    },
+    {
+      "requested": [
+        "mcs",
+        "--version"
+      ],
+      "resolved": null,
+      "status": "NOT_FOUND",
+      "exit_code": null,
+      "output": "No process started"
+    },
+    {
+      "requested": [
+        "csc",
+        "-version"
+      ],
+      "resolved": null,
+      "status": "NOT_FOUND",
+      "exit_code": null,
+      "output": "No process started"
+    },
+    {
+      "requested": [
+        "Unity",
+        "-version"
+      ],
+      "resolved": null,
+      "status": "NOT_FOUND",
+      "exit_code": null,
+      "output": "No process started"
+    }
+  ],
+  "environment_policy": "Allowlist only. No credentials, private data, full prompts or complete environment dump.",
+  "os_release": "PRETTY_NAME=\"Debian GNU/Linux 13 (trixie)\"\nNAME=\"Debian GNU/Linux\"\nVERSION_ID=\"13\"\nVERSION=\"13 (trixie)\"\nVERSION_CODENAME=trixie\nDEBIAN_VERSION_FULL=13.3\nID=debian\nHOME_URL=\"https://www.debian.org/\"\nSUPPORT_URL=\"https://www.debian.org/support\"\nBUG_REPORT_URL=\"https://bugs.debian.org/\"\n",
+  "unity_locations_checked": {
+    "/opt/Unity/Editor/Unity": false,
+    "/opt/unity/Editor/Unity": false,
+    "/Applications/Unity/Hub/Editor/6000.0.62f1/Unity.app/Contents/MacOS/Unity": false,
+    "/usr/bin/Unity": false
+  },
+  "resource_limits": {
+    "cpu_count": 5,
+    "mem_total": "MemTotal:        6090704 kB"
+  }
+}

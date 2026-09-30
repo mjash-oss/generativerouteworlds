@@ -1,0 +1,16 @@
+{
+  "scope": "Source template inventory, NOT NUnit test discovery or execution",
+  "total_templates": 77,
+  "by_provenance": {
+    "SharedRequired": 52,
+    "AstraAdded": 25
+  },
+  "by_layer": {
+    "EditMode": 67,
+    "PlayMode": 10
+  },
+  "csharp_executed": 0,
+  "csharp_passed": 0,
+  "csharp_status": "NOT_RUN",
+  "original_student_suite_supplied": false
+}

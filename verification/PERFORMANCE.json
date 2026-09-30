@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "status": "NOT_RUN",
+  "native_samples": 0,
+  "frame_time_median_s": null,
+  "frame_time_p95_s": null,
+  "storage_latency_distribution": null,
+  "instrumentation_source": [
+    "Assets/Popmem/UnityAdapters/BootstrapRoot.cs: native Profiler marker",
+    "Assets/Popmem/Tests/PlayMode/NativeFixtureTests.cs: scripted native timing metadata"
+  ],
+  "planned_context": "Native graphics-enabled fixed-fixture test; report CPU, GPU, OS, editor/player, resolution and sample count",
+  "known_measurement_limit": "Current native test records simulation dt clamped to 0.001..0.25 s, not an unbiased frame-latency distribution under severe stalls. Use native Profiler for wall frame/storage timing.",
+  "universal_fps_target": null,
+  "acceptance": "No performance claim; actual native profiling required"
+}

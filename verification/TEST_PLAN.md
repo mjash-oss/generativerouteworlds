@@ -29,3 +29,13 @@ change, with an explicit reason and new version, not an automated repair.
   not fault-detection evidence.
 - Native tests: meaningful predicates, bounded timeouts, no arbitrary sleeps.
   Manual checklist is NOT_RUN until a human records actual inspection.
+
+## Recorded implementation inventory (does not change pre-code expectations)
+
+The final catalog uses descriptive G01–G11 sub-identifiers plus R-* identifiers
+for added edge/failure cases, rather than filling unused G12–G24 labels. The
+original pre-code numeric thresholds, seed battery, error budget and golden
+files are unchanged. The missing original student suite remains missing.
+`TEST_CATALOG.csv` counts authored method templates, not discovered NUnit cases.
+All C#/Unity templates are NOT_RUN. Independent Python evidence has a different
+scope and cannot satisfy native acceptance or the five C# mutation kills.

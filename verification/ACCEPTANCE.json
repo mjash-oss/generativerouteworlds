@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "recorded_utc": "2026-09-30T06:19:20.563008+00:00",
+  "decision": "SOURCE_REVIEW_CANDIDATE_ONLY_NATIVE_ACCEPTANCE_BLOCKED",
+  "csharp_compiled": false,
+  "unity_available": false,
+  "original_approved_workbook_supplied": false,
+  "original_student_tests_supplied": false,
+  "artifact_tests": {
+    "framework": "Python unittest",
+    "executed": 13,
+    "passed": 13,
+    "failed": 0,
+    "scope": "artifact/oracle only",
+    "log": "logs/artifact-tests-final.log"
+  },
+  "reference_stochastic": {
+    "executed_prior_checks": 3,
+    "passed": 3,
+    "draws_per_prior": 8192,
+    "epsilon": 0.03086409183413025,
+    "scope": "independent Python, not C#"
+  },
+  "reference_faults": {
+    "injected": 5,
+    "detected": 5,
+    "scope": "independent Python record/oracle checker, not C# mutation kills"
+  },
+  "csharp_test_templates": {
+    "scope": "Source template inventory, NOT NUnit test discovery or execution",
+    "total_templates": 77,
+    "by_provenance": {
+      "SharedRequired": 52,
+      "AstraAdded": 25
+    },
+    "by_layer": {
+      "EditMode": 67,
+      "PlayMode": 10
+    },
+    "csharp_executed": 0,
+    "csharp_passed": 0,
+    "csharp_status": "NOT_RUN",
+    "original_student_suite_supplied": false
+  },
+  "csharp_mutations": {
+    "planned": 5,
+    "executed": 0,
+    "killed": 0,
+    "status": "NOT_RUN"
+  },
+  "native_status": {
+    "import": "NOT_RUN",
+    "package_resolution": "NOT_RUN",
+    "edit_mode": "NOT_RUN",
+    "play_mode": "NOT_RUN",
+    "build_windows": "NOT_RUN",
+    "build_linux": "NOT_RUN",
+    "build_macos": "NOT_RUN",
+    "standalone_smoke": "NOT_RUN",
+    "manual_visual": "NOT_RUN",
+    "performance": "NOT_RUN",
+    "ios": "NOT_RUN"
+  },
+  "acceptance_log": "logs/final-native-attempts.json",
+  "input_hashes": "../provenance/INPUTS.sha256",
+  "final_commit_location": "external release FREEZE.json; no self-referential committed hash"
+}

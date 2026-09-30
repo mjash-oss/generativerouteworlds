@@ -1,0 +1,39 @@
+{
+  "scope": "INDEPENDENT PYTHON RECORD/ORACLE FAULT INJECTION ONLY; NOT C# mutation kills or Unity fault-test passes",
+  "executed_utc": "2026-09-30T06:04:26.024626+00:00",
+  "baseline": "synthetic authored example + pre-code seed ledger validated first",
+  "faults": [
+    {
+      "fault": "class/appearance stream coupling",
+      "expected": "class-appearance-coupling",
+      "observed": "class-appearance-coupling",
+      "status": "DETECTED"
+    },
+    {
+      "fault": "missing fourth submission",
+      "expected": "missing-response",
+      "observed": "missing-response",
+      "status": "DETECTED"
+    },
+    {
+      "fault": "duplicate fare row",
+      "expected": "duplicate-fare",
+      "observed": "duplicate-fare",
+      "status": "DETECTED"
+    },
+    {
+      "fault": "corrupt checkpoint envelope",
+      "expected": "corrupt-record",
+      "observed": "corrupt-record",
+      "status": "DETECTED"
+    },
+    {
+      "fault": "mismatched acknowledgement hash",
+      "expected": "ack-mismatch",
+      "observed": "ack-mismatch",
+      "status": "DETECTED"
+    }
+  ],
+  "csharp_mutations_status": "NOT_RUN (separate campaign log)",
+  "all_detected": true
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "command_kind": "managed",
+  "started_utc": "2026-09-30T06:18:16.422897+00:00",
+  "project": "/mnt/data/popmem-astra-candidate",
+  "output": "/mnt/data/popmem-astra-candidate/verification/logs/managed-attempt-final",
+  "platform_requested": "linux",
+  "status": "NOT_RUN",
+  "native_graphics_verified": false,
+  "exit_code": 77,
+  "reason": "Required executable not found; not a failed test and not a pass",
+  "process_started": false,
+  "argv": [],
+  "requested_tool": "dotnet",
+  "finished_utc": "2026-09-30T06:18:16.423332+00:00"
+}

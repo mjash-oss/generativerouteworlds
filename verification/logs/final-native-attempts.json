@@ -1,0 +1,139 @@
+{
+  "utc": "2026-09-30T06:18:21.013713+00:00",
+  "scope": "Actual executable-resolution attempts; no Unity/C# process could be started",
+  "verification_script_sha256": "ac245bbb1ef179403c1ab2038c00c4e436112a6c50a1ddfb9ec5c0f1d4dedf3d",
+  "mutation_script_sha256": "87405e4b093fa8fdd90d2765dd36c44f7b92fcdb22d01488ffdd1c8b6722fbe1",
+  "attempts": [
+    {
+      "id": "setup",
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "/mnt/data/popmem-astra-candidate/scripts/verify.py",
+        "setup",
+        "--out",
+        "/mnt/data/popmem-astra-candidate/verification/logs/setup-attempt-final"
+      ],
+      "exit_code": 77,
+      "status": "NOT_RUN",
+      "process_started": false,
+      "result": "verification/logs/setup-attempt-final/result.json"
+    },
+    {
+      "id": "edit",
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "/mnt/data/popmem-astra-candidate/scripts/verify.py",
+        "edit",
+        "--out",
+        "/mnt/data/popmem-astra-candidate/verification/logs/edit-attempt-final"
+      ],
+      "exit_code": 77,
+      "status": "NOT_RUN",
+      "process_started": false,
+      "result": "verification/logs/edit-attempt-final/result.json"
+    },
+    {
+      "id": "play",
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "/mnt/data/popmem-astra-candidate/scripts/verify.py",
+        "play",
+        "--out",
+        "/mnt/data/popmem-astra-candidate/verification/logs/play-attempt-final"
+      ],
+      "exit_code": 77,
+      "status": "NOT_RUN",
+      "process_started": false,
+      "result": "verification/logs/play-attempt-final/result.json"
+    },
+    {
+      "id": "managed",
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "/mnt/data/popmem-astra-candidate/scripts/verify.py",
+        "managed",
+        "--out",
+        "/mnt/data/popmem-astra-candidate/verification/logs/managed-attempt-final"
+      ],
+      "exit_code": 77,
+      "status": "NOT_RUN",
+      "process_started": false,
+      "result": "verification/logs/managed-attempt-final/result.json"
+    },
+    {
+      "id": "build-windows",
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "/mnt/data/popmem-astra-candidate/scripts/verify.py",
+        "build",
+        "--platform",
+        "windows",
+        "--out",
+        "/mnt/data/popmem-astra-candidate/verification/logs/build-windows-attempt-final"
+      ],
+      "exit_code": 77,
+      "status": "NOT_RUN",
+      "process_started": false,
+      "result": "verification/logs/build-windows-attempt-final/result.json"
+    },
+    {
+      "id": "build-linux",
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "/mnt/data/popmem-astra-candidate/scripts/verify.py",
+        "build",
+        "--platform",
+        "linux",
+        "--out",
+        "/mnt/data/popmem-astra-candidate/verification/logs/build-linux-attempt-final"
+      ],
+      "exit_code": 77,
+      "status": "NOT_RUN",
+      "process_started": false,
+      "result": "verification/logs/build-linux-attempt-final/result.json"
+    },
+    {
+      "id": "build-macos",
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "/mnt/data/popmem-astra-candidate/scripts/verify.py",
+        "build",
+        "--platform",
+        "macos",
+        "--out",
+        "/mnt/data/popmem-astra-candidate/verification/logs/build-macos-attempt-final"
+      ],
+      "exit_code": 77,
+      "status": "NOT_RUN",
+      "process_started": false,
+      "result": "verification/logs/build-macos-attempt-final/result.json"
+    },
+    {
+      "id": "player",
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "/mnt/data/popmem-astra-candidate/scripts/verify.py",
+        "smoke",
+        "--out",
+        "/mnt/data/popmem-astra-candidate/verification/logs/player-attempt-final"
+      ],
+      "exit_code": 77,
+      "status": "NOT_RUN",
+      "process_started": false,
+      "result": "verification/logs/player-attempt-final/result.json"
+    },
+    {
+      "id": "csharp-mutations",
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "/mnt/data/popmem-astra-candidate/scripts/mutation_campaign.py",
+        "--out",
+        "/mnt/data/popmem-astra-candidate/verification/logs/csharp-mutations-attempt-final"
+      ],
+      "exit_code": 77,
+      "status": "NOT_RUN",
+      "baseline_or_mutant_executed": false,
+      "result": "verification/logs/csharp-mutations-attempt-final/campaign.json"
+    }
+  ]
+}

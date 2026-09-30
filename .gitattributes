@@ -4,3 +4,8 @@
 *.png binary
 *.unity text eol=lf
 *.meta text eol=lf
+
+# Preserve exact evidence bytes, including recorded CSV CRLF/progress output.
+verification/logs/** -text
+# Raw evidence may legitimately use CRLF; preserve bytes, do not normalize the seed ledger.
+verification/logs/** whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

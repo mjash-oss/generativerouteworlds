@@ -1,0 +1,18 @@
+test_assembly_direction_and_package_pin_consistency (test_artifacts.ArtifactIntegrity.test_assembly_direction_and_package_pin_consistency) ... ok
+test_canonical_hand_encoding_oracle (test_artifacts.ArtifactIntegrity.test_canonical_hand_encoding_oracle) ... ok
+test_every_nunit_template_records_oracle_requirement_and_provenance (test_artifacts.ArtifactIntegrity.test_every_nunit_template_records_oracle_requirement_and_provenance) ... ok
+test_fixture_source_stamp_is_exact_not_a_render_certificate (test_artifacts.ArtifactIntegrity.test_fixture_source_stamp_is_exact_not_a_render_certificate) ... ok
+test_hand_categorical_boundary_oracle (test_artifacts.ArtifactIntegrity.test_hand_categorical_boundary_oracle) ... ok
+test_hash_framing_hand_equivalence_and_distinctions (test_artifacts.ArtifactIntegrity.test_hash_framing_hand_equivalence_and_distinctions) ... ok
+test_meta_guids_are_unique_and_scene_bindings_resolve (test_artifacts.ArtifactIntegrity.test_meta_guids_are_unique_and_scene_bindings_resolve) ... ok
+test_native_ui_asset_structure_and_explicit_dummy_labels (test_artifacts.ArtifactIntegrity.test_native_ui_asset_structure_and_explicit_dummy_labels) ... ok
+test_original_input_hashes (test_artifacts.ArtifactIntegrity.test_original_input_hashes) ... ok
+test_precode_golden_files_are_unchanged (test_artifacts.ArtifactIntegrity.test_precode_golden_files_are_unchanged) ... ok
+test_runtime_code_has_no_vendor_namespace_or_network_client (test_artifacts.ArtifactIntegrity.test_runtime_code_has_no_vendor_namespace_or_network_client) ... ok
+test_sigmoid_analytic_reference_not_csharp (test_artifacts.ArtifactIntegrity.test_sigmoid_analytic_reference_not_csharp) ... ok
+test_synthetic_examples_hashes_and_semantics_not_player_evidence (test_artifacts.ArtifactIntegrity.test_synthetic_examples_hashes_and_semantics_not_player_evidence) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.026s
+
+OK

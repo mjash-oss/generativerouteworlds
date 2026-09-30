@@ -1,0 +1,18 @@
+Scope: integrity/source preflight only; NOT C# compile, test execution or mutant kill.
+UTC: 2026-09-30T06:17:43.731744+00:00
+command=["/opt/pyvenv/bin/python", "-m", "compileall", "-q", "scripts", "oracles", "tools"]
+
+exit_code=0
+command=["git", "diff", "--check"]
+
+exit_code=0
+PRECODE_GOLDEN_UNCHANGED SHA256SUMS 8d9ba6396fc151617a69bb1480b497e778790ac059778eb4f0f3a71c535d28f5
+PRECODE_GOLDEN_UNCHANGED assay-1-v1.json ae5d9350a0c1225e134123a56c37f4a804c0fcd648b84e28f6fb426e4e010a5e
+PRECODE_GOLDEN_UNCHANGED seed-ledger-qa-001.json afca40bf869437eb6243fcc4abd519a669e2b4094d59959d9611bcd7bc6884a3
+PRECODE_GOLDEN_UNCHANGED seed-vectors.json 552613771a5d4ea2f1b38df5eef32b4acff715effd4f73f79aa5a7ea4791ef46
+MUTATION_ANCHORS_UNIQUE_ONLY class-appearance-coupling [1]
+MUTATION_ANCHORS_UNIQUE_ONLY missing-response-submission [1, 1, 1]
+MUTATION_ANCHORS_UNIQUE_ONLY duplicate-fare [1, 1]
+MUTATION_ANCHORS_UNIQUE_ONLY accept-corrupt-checkpoint [1]
+MUTATION_ANCHORS_UNIQUE_ONLY acknowledge-wrong-hash [1]
+PASS for listed artifact/source checks only. Native compilation and execution remain NOT_RUN.

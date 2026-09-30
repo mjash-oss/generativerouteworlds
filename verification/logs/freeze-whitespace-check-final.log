@@ -1,0 +1,3 @@
+Command: git diff --cached --check
+Raw evidence CRLF acknowledged by attributes; science/source unchanged.
+exit_code=0

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "command_kind": "smoke",
+  "started_utc": "2026-09-30T06:18:19.864814+00:00",
+  "project": "/mnt/data/popmem-astra-candidate",
+  "output": "/mnt/data/popmem-astra-candidate/verification/logs/player-attempt-final",
+  "platform_requested": "linux",
+  "status": "NOT_RUN",
+  "native_graphics_verified": false,
+  "exit_code": 77,
+  "reason": "Required executable not found; not a failed test and not a pass",
+  "process_started": false,
+  "dummy_profile": "QA-SMOKE-86ce36ffd46c",
+  "argv": [],
+  "requested_tool": "None",
+  "finished_utc": "2026-09-30T06:18:19.864973+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "command_kind": "play",
+  "started_utc": "2026-09-30T05:57:17.286986+00:00",
+  "project": "/mnt/data/popmem-astra-candidate",
+  "output": "/mnt/data/popmem-astra-candidate/verification/logs/play-attempt-01",
+  "platform_requested": "linux",
+  "status": "NOT_RUN",
+  "native_graphics_verified": false,
+  "exit_code": 77,
+  "reason": "Required executable not found; not a failed test and not a pass",
+  "process_started": false,
+  "argv": [],
+  "requested_tool": "Unity",
+  "finished_utc": "2026-09-30T05:57:17.287277+00:00"
+}

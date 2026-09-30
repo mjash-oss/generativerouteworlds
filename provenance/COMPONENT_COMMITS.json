@@ -1,0 +1,10 @@
+{
+  "scope": "Component commits before final evidence/freeze commit; no native compilation implied",
+  "commits": {
+    "oracles": "a3c51e7aa23749a84e003d7da530f780d0c50fcb",
+    "domain": "ec50207be4805ed45742ba0e2dd7376a743a87cf",
+    "application": "4dfcc64ce14617f23dfd54157209e544f9c39994",
+    "native": "8ba412812b7b0369599a5536c000a4b34f54c9a5",
+    "tests": "890730bf874e41d7f9a8a0967c4b31ac67930a12"
+  }
+}
