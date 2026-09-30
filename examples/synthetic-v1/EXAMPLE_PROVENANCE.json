@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "scope": "SYNTHETIC AUTHORED EXAMPLES; NOT C# OUTPUT, NOT UNITY EXECUTION, NOT EXPOSURE EVIDENCE",
+  "authoring_source": "tools/author_examples.py",
+  "seed_source": "golden/seed-ledger-qa-001.json (pre-code independent oracle)",
+  "scene_source_stamp": "07250f566c7e80beb802571cca12b6772e8521c99e430451f58e7ea133f08db3",
+  "world_sha256": "63530b29adfa1009e60a34dbe42bdfae85c5cecddcd1aa5e895148b1aa683f01",
+  "drive_content_sha256": "13e326011049e9cf522060bda1e2848bdc7830e4ebde2a1f3bd170b4569812c8",
+  "exposure_note": "No criterion-eligible observations asserted; hypothetical realization fields illustrate schema only."
+}

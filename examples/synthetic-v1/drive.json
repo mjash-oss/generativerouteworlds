@@ -1,0 +1,479 @@
+{
+  "schema_version": 1,
+  "run_id": "run-example-authored-0001",
+  "content_id": "13e326011049e9cf522060bda1e2848bdc7830e4ebde2a1f3bd170b4569812c8",
+  "content": {
+    "schema_version": 1,
+    "seed_schema": "popmem.seed.v1",
+    "base_drive": "7ec7a04b6006334955846632a1fc4e2e65fb2b71d3c0534d61e98c4b0b8c010a",
+    "day_id": "day-001",
+    "session_id": "session-001",
+    "content_slot": "slot-001",
+    "world": {
+      "id": "compact-world-v1",
+      "sha256": "63530b29adfa1009e60a34dbe42bdfae85c5cecddcd1aa5e895148b1aa683f01",
+      "kind": "world"
+    },
+    "day": {
+      "id": "day-001",
+      "sha256": "307ca61f4447dadb17872e26b3b1f80153ce0421c065cb3738bccd7ed20f1eb0",
+      "kind": "day"
+    },
+    "direction": 0,
+    "objects": [
+      {
+        "call_id": "object-00",
+        "class_id": "industrial",
+        "identity_id": "persistent-industrial",
+        "class_key": "7683131dc6b9f1bf120e26a464bb2ffc6df29f056a1700c2e00a29f347b95b85",
+        "identity_root": "c85255eebf170da6550f81057fe3fb088978c45399867f5d77d702bf2eef9ece",
+        "u_key": "777f0ed6afa2ee59398004e13f596654332f4ca355278827a5e93356da3c9665",
+        "v_key": "cf5dfa9b63b05450478366e86f67dd00b4f5634030d5b18e122ce10fcbf9c616",
+        "behaviour_key": "f057ce6bbbe132c61d275bab1ca440a1e116a0cec47013ba3bdfe5a2f6f4fe5a",
+        "appearance_u": 0.46678250066146243,
+        "appearance_v": 0.8100277547234225,
+        "behaviour_draw": 0.9388398182890156,
+        "catalogue_version": "placeholder-catalogue-v1",
+        "envelope_version": "appearance-envelope-qa-v1",
+        "source_prior": "route-mixture-v1",
+        "source_coordinate_s_m": 15,
+        "source_prior_ids": [
+          "industrial-prior",
+          "commercial-prior",
+          "residential-prior"
+        ],
+        "source_zone_weights": [
+          1,
+          0,
+          0
+        ],
+        "pose": {
+          "x_m": -5,
+          "y_m": 0,
+          "z_m": 15,
+          "yaw_deg": 0
+        },
+        "behaviour": "stationary-roadside-qa",
+        "trigger_min_s_m": 10,
+        "trigger_max_s_m": 20,
+        "realized_prior": [
+          0.7,
+          0.2,
+          0.1
+        ],
+        "prior_class_ids": [
+          "industrial",
+          "commercial",
+          "residential"
+        ]
+      },
+      {
+        "call_id": "object-01",
+        "class_id": "residential",
+        "identity_id": "anon-68d45baf8c25134aa5243df865f50365b579f759a4be97bf7c21ab2b05fc0102",
+        "class_key": "ecc0f5766e92b20a8698ca2fdca3ca5d74ff10109870630265ff42956db85a45",
+        "identity_root": "a3e9ff065fe08734c3eaa7625f15e7376e2516ec8f1a4bfd0b8d6cbcaa7470a9",
+        "u_key": "dc6a3e7c504185fdfc3aebf2859717bdd76938596def8866a0370f3c4b28ced6",
+        "v_key": "93943ae8a1d25a30938575d09072ecd2542f43e4699cfbc787a42813c597290e",
+        "behaviour_key": "93811d545a09082860be279599404a09044ab83b1a7df5bda399f5a5a34d450a",
+        "appearance_u": 0.8609961560725932,
+        "appearance_v": 0.5764805620145322,
+        "behaviour_draw": 0.5761888819634217,
+        "catalogue_version": "placeholder-catalogue-v1",
+        "envelope_version": "appearance-envelope-qa-v1",
+        "source_prior": "route-mixture-v1",
+        "source_coordinate_s_m": 35,
+        "source_prior_ids": [
+          "industrial-prior",
+          "commercial-prior",
+          "residential-prior"
+        ],
+        "source_zone_weights": [
+          1,
+          0,
+          0
+        ],
+        "pose": {
+          "x_m": -5,
+          "y_m": 0,
+          "z_m": 35,
+          "yaw_deg": 0
+        },
+        "behaviour": "stationary-roadside-qa",
+        "trigger_min_s_m": 30,
+        "trigger_max_s_m": 40,
+        "realized_prior": [
+          0.7,
+          0.2,
+          0.1
+        ],
+        "prior_class_ids": [
+          "industrial",
+          "commercial",
+          "residential"
+        ]
+      },
+      {
+        "call_id": "object-02",
+        "class_id": "commercial",
+        "identity_id": "anon-c90d1e0f6e1ac4802969aaab6cdce76e4dc77e3ff4324a14cd8dc89e831d58f8",
+        "class_key": "ac8603ce66c14950f2cb587eb19c9d3050ff95c2e4a83955df46d1a796b79aea",
+        "identity_root": "0d07c4fca8aa8a743c6d9739f035c47cf8953bc7a0a8eebfb30f967b4f83d963",
+        "u_key": "5d454d9f17e93d6d8d0f742915211d9305306d009ae9918a35b5cc60a2e7649a",
+        "v_key": "70301ea32d9e2444206d38d1bae5912824afcced5ae6f55ec6a104c6883f55ae",
+        "behaviour_key": "714e1d2008b5a1d34a253c8cb7e759ebf54ca90521bc37d9e962fe0bc98c93e4",
+        "appearance_u": 0.3643387330447795,
+        "appearance_v": 0.4382342480072272,
+        "behaviour_draw": 0.4425981715400753,
+        "catalogue_version": "placeholder-catalogue-v1",
+        "envelope_version": "appearance-envelope-qa-v1",
+        "source_prior": "route-mixture-v1",
+        "source_coordinate_s_m": 55,
+        "source_prior_ids": [
+          "industrial-prior",
+          "commercial-prior",
+          "residential-prior"
+        ],
+        "source_zone_weights": [
+          0,
+          1,
+          0
+        ],
+        "pose": {
+          "x_m": 15,
+          "y_m": 0,
+          "z_m": 45,
+          "yaw_deg": 90
+        },
+        "behaviour": "stationary-roadside-qa",
+        "trigger_min_s_m": 50,
+        "trigger_max_s_m": 60,
+        "realized_prior": [
+          0.15,
+          0.7,
+          0.15
+        ],
+        "prior_class_ids": [
+          "industrial",
+          "commercial",
+          "residential"
+        ]
+      },
+      {
+        "call_id": "object-03",
+        "class_id": "industrial",
+        "identity_id": "anon-27420b6435fa6f943f02ea096b0f711f4b6be752645808fcb40d4256fd39ca9a",
+        "class_key": "13f78692179ebfb0781d479ad4170d21fc72cccc4d8e6a573a2663a8b6ba115c",
+        "identity_root": "8a1d361ad45762bd1dfa0948489f6c3bfd631bd653e41935d0b3fa13397cc96e",
+        "u_key": "455167a73170734cbd19e70c4bd2ebea3ac5bad3f604af296987b1defe0ab47e",
+        "v_key": "f9b0a7d497668132a052d95ceba500336e73a95c95e355cece0e01085849b05e",
+        "behaviour_key": "b292a01bbcb08232374365d46ea2c308eaf5e320459feb451abd7c6452ab45d8",
+        "appearance_u": 0.27077339012015655,
+        "appearance_v": 0.9753518003484718,
+        "behaviour_draw": 0.6975498264043285,
+        "catalogue_version": "placeholder-catalogue-v1",
+        "envelope_version": "appearance-envelope-qa-v1",
+        "source_prior": "route-mixture-v1",
+        "source_coordinate_s_m": 75,
+        "source_prior_ids": [
+          "industrial-prior",
+          "commercial-prior",
+          "residential-prior"
+        ],
+        "source_zone_weights": [
+          0,
+          1,
+          0
+        ],
+        "pose": {
+          "x_m": 15,
+          "y_m": 0,
+          "z_m": 55,
+          "yaw_deg": 0
+        },
+        "behaviour": "stationary-roadside-qa",
+        "trigger_min_s_m": 70,
+        "trigger_max_s_m": 80,
+        "realized_prior": [
+          0.15,
+          0.7,
+          0.15
+        ],
+        "prior_class_ids": [
+          "industrial",
+          "commercial",
+          "residential"
+        ]
+      },
+      {
+        "call_id": "object-04",
+        "class_id": "commercial",
+        "identity_id": "anon-a3ef4fb2fcd72d6f1ec3b44c57908e135a7faa4cead5a234976ce924ba15c536",
+        "class_key": "1aee097d36def7accc74018c7d9915bf03ad173be899a094235af9d7d4a10168",
+        "identity_root": "027eeaa13d87e3344187c179ab13bdb2f40dfcf67b7ad27857b1cc54bd238edf",
+        "u_key": "6c9d7f3888b2389c2747beb9ef66973b99e4e5bf344002116e408adbce99b57e",
+        "v_key": "bed295891d8ffe78cb28f965ae06d89ca21fc0efd4fdf71f644ed8d18d87354a",
+        "behaviour_key": "d418c26c0da16a2eb4f4e22b0d93393c54c05f6bf164cfd79f26d683ff5aeec0",
+        "appearance_u": 0.42427821283553946,
+        "appearance_v": 0.7454007587198815,
+        "behaviour_draw": 0.8285027993966928,
+        "catalogue_version": "placeholder-catalogue-v1",
+        "envelope_version": "appearance-envelope-qa-v1",
+        "source_prior": "route-mixture-v1",
+        "source_coordinate_s_m": 95,
+        "source_prior_ids": [
+          "industrial-prior",
+          "commercial-prior",
+          "residential-prior"
+        ],
+        "source_zone_weights": [
+          0,
+          0,
+          1
+        ],
+        "pose": {
+          "x_m": 15,
+          "y_m": 0,
+          "z_m": 75,
+          "yaw_deg": 0
+        },
+        "behaviour": "stationary-roadside-qa",
+        "trigger_min_s_m": 90,
+        "trigger_max_s_m": 100,
+        "realized_prior": [
+          0.1,
+          0.2,
+          0.7
+        ],
+        "prior_class_ids": [
+          "industrial",
+          "commercial",
+          "residential"
+        ]
+      },
+      {
+        "call_id": "object-05",
+        "class_id": "residential",
+        "identity_id": "anon-659fc0ac3aacd14e044e438e0bc514a6035b60c034d8dfb69a396ab76e6e790e",
+        "class_key": "984ad26c655882544212eec94fbfb9afaea04c2f2e03659ff06cc6ae29222306",
+        "identity_root": "846f3684aa09f87b889823499b06ac66792c29d23800f2f86e16cef11679d06d",
+        "u_key": "06fee94d8237f60cd309e329f945aa6225bdd6eb8723980cb748da2d2b035496",
+        "v_key": "ce9a92b57efc6fca770886fa193ea93c52d9ddecb3baeec81862a2a87b8be5d4",
+        "behaviour_key": "2a707b7430957dae360732fce030b8509cdc0f7f3bddb1f77fdedfcb1f000f34",
+        "appearance_u": 0.02732713835050027,
+        "appearance_v": 0.8070460980516018,
+        "behaviour_draw": 0.1657788427988488,
+        "catalogue_version": "placeholder-catalogue-v1",
+        "envelope_version": "appearance-envelope-qa-v1",
+        "source_prior": "route-mixture-v1",
+        "source_coordinate_s_m": 110,
+        "source_prior_ids": [
+          "industrial-prior",
+          "commercial-prior",
+          "residential-prior"
+        ],
+        "source_zone_weights": [
+          0,
+          0,
+          1
+        ],
+        "pose": {
+          "x_m": 15,
+          "y_m": 0,
+          "z_m": 90,
+          "yaw_deg": 0
+        },
+        "behaviour": "stationary-roadside-qa",
+        "trigger_min_s_m": 105,
+        "trigger_max_s_m": 115,
+        "realized_prior": [
+          0.1,
+          0.2,
+          0.7
+        ],
+        "prior_class_ids": [
+          "industrial",
+          "commercial",
+          "residential"
+        ]
+      }
+    ],
+    "events": [
+      {
+        "call_id": "pulse-00",
+        "actor_identity_id": "roadside-pulse-qa",
+        "event_class": "roadside",
+        "variant": "pulse",
+        "site_id": "event-site",
+        "event_key": "efe19af97cc544a1209617ce1a1c0336dc5138cc6c9a1a2eb9712d010b3953aa",
+        "min_s_m": 85,
+        "max_s_m": 100,
+        "expected_duration_s": 3,
+        "period_s": 1,
+        "amplitude": 0.1,
+        "preconditions": [
+          "on-prescribed-route"
+        ],
+        "persistence_ref": "",
+        "safety_policy": "visual-child-only-v1",
+        "exposure_policy": "potential-exposure-qa-v1"
+      }
+    ],
+    "signals": [
+      {
+        "signal_id": "control-00",
+        "phase_policy": "fixed-mutual-exclusion-qa-v1",
+        "signal_key": "c94d36a01b62d704acb9226b8c8c5a7e6362b3b2eda79bbce7da0da3dc7222f6",
+        "clock": 1,
+        "s_m": 60,
+        "actor_go_s": 4,
+        "player_go_s": 4,
+        "clearance_s": 1,
+        "phase_offset_s": 0,
+        "intended_arrival_condition": "none;cycle-is-not-rewritten"
+      }
+    ],
+    "seed_ledger": [
+      {
+        "name": "object-00/class",
+        "key": "7683131dc6b9f1bf120e26a464bb2ffc6df29f056a1700c2e00a29f347b95b85",
+        "draw": 0.46293754078826743
+      },
+      {
+        "name": "object-00/appearance/u",
+        "key": "777f0ed6afa2ee59398004e13f596654332f4ca355278827a5e93356da3c9665",
+        "draw": 0.46678250066146243
+      },
+      {
+        "name": "object-00/appearance/v",
+        "key": "cf5dfa9b63b05450478366e86f67dd00b4f5634030d5b18e122ce10fcbf9c616",
+        "draw": 0.8100277547234225
+      },
+      {
+        "name": "object-00/behaviour",
+        "key": "f057ce6bbbe132c61d275bab1ca440a1e116a0cec47013ba3bdfe5a2f6f4fe5a",
+        "draw": 0.9388398182890156
+      },
+      {
+        "name": "object-01/class",
+        "key": "ecc0f5766e92b20a8698ca2fdca3ca5d74ff10109870630265ff42956db85a45",
+        "draw": 0.9248193182125515
+      },
+      {
+        "name": "object-01/appearance/u",
+        "key": "dc6a3e7c504185fdfc3aebf2859717bdd76938596def8866a0370f3c4b28ced6",
+        "draw": 0.8609961560725932
+      },
+      {
+        "name": "object-01/appearance/v",
+        "key": "93943ae8a1d25a30938575d09072ecd2542f43e4699cfbc787a42813c597290e",
+        "draw": 0.5764805620145322
+      },
+      {
+        "name": "object-01/behaviour",
+        "key": "93811d545a09082860be279599404a09044ab83b1a7df5bda399f5a5a34d450a",
+        "draw": 0.5761888819634217
+      },
+      {
+        "name": "object-02/class",
+        "key": "ac8603ce66c14950f2cb587eb19c9d3050ff95c2e4a83955df46d1a796b79aea",
+        "draw": 0.673919904604877
+      },
+      {
+        "name": "object-02/appearance/u",
+        "key": "5d454d9f17e93d6d8d0f742915211d9305306d009ae9918a35b5cc60a2e7649a",
+        "draw": 0.3643387330447795
+      },
+      {
+        "name": "object-02/appearance/v",
+        "key": "70301ea32d9e2444206d38d1bae5912824afcced5ae6f55ec6a104c6883f55ae",
+        "draw": 0.4382342480072272
+      },
+      {
+        "name": "object-02/behaviour",
+        "key": "714e1d2008b5a1d34a253c8cb7e759ebf54ca90521bc37d9e962fe0bc98c93e4",
+        "draw": 0.4425981715400753
+      },
+      {
+        "name": "object-03/class",
+        "key": "13f78692179ebfb0781d479ad4170d21fc72cccc4d8e6a573a2663a8b6ba115c",
+        "draw": 0.07799569193559364
+      },
+      {
+        "name": "object-03/appearance/u",
+        "key": "455167a73170734cbd19e70c4bd2ebea3ac5bad3f604af296987b1defe0ab47e",
+        "draw": 0.27077339012015655
+      },
+      {
+        "name": "object-03/appearance/v",
+        "key": "f9b0a7d497668132a052d95ceba500336e73a95c95e355cece0e01085849b05e",
+        "draw": 0.9753518003484718
+      },
+      {
+        "name": "object-03/behaviour",
+        "key": "b292a01bbcb08232374365d46ea2c308eaf5e320459feb451abd7c6452ab45d8",
+        "draw": 0.6975498264043285
+      },
+      {
+        "name": "object-04/class",
+        "key": "1aee097d36def7accc74018c7d9915bf03ad173be899a094235af9d7d4a10168",
+        "draw": 0.10519465739241318
+      },
+      {
+        "name": "object-04/appearance/u",
+        "key": "6c9d7f3888b2389c2747beb9ef66973b99e4e5bf344002116e408adbce99b57e",
+        "draw": 0.42427821283553946
+      },
+      {
+        "name": "object-04/appearance/v",
+        "key": "bed295891d8ffe78cb28f965ae06d89ca21fc0efd4fdf71f644ed8d18d87354a",
+        "draw": 0.7454007587198815
+      },
+      {
+        "name": "object-04/behaviour",
+        "key": "d418c26c0da16a2eb4f4e22b0d93393c54c05f6bf164cfd79f26d683ff5aeec0",
+        "draw": 0.8285027993966928
+      },
+      {
+        "name": "object-05/class",
+        "key": "984ad26c655882544212eec94fbfb9afaea04c2f2e03659ff06cc6ae29222306",
+        "draw": 0.5948916926039107
+      },
+      {
+        "name": "object-05/appearance/u",
+        "key": "06fee94d8237f60cd309e329f945aa6225bdd6eb8723980cb748da2d2b035496",
+        "draw": 0.02732713835050027
+      },
+      {
+        "name": "object-05/appearance/v",
+        "key": "ce9a92b57efc6fca770886fa193ea93c52d9ddecb3baeec81862a2a87b8be5d4",
+        "draw": 0.8070460980516018
+      },
+      {
+        "name": "object-05/behaviour",
+        "key": "2a707b7430957dae360732fce030b8509cdc0f7f3bddb1f77fdedfcb1f000f34",
+        "draw": 0.1657788427988488
+      },
+      {
+        "name": "pulse-00/event",
+        "key": "efe19af97cc544a1209617ce1a1c0336dc5138cc6c9a1a2eb9712d010b3953aa",
+        "draw": 0.9370362147426663
+      },
+      {
+        "name": "control-00/signal",
+        "key": "c94d36a01b62d704acb9226b8c8c5a7e6362b3b2eda79bbce7da0da3dc7222f6",
+        "draw": 0.7863344326864408
+      }
+    ]
+  },
+  "overlay": {
+    "overlay_id": "normal-qa-v1",
+    "mode_key": "d6820d9ebc3f8bef68a5c77f51e98987597cb321655241d9191eef38c5e94ee3",
+    "scoring_policy": "fare-tip-qa-v1",
+    "mode": 0,
+    "authorized_changes": [
+      "scoring_policy",
+      "input_capability"
+    ]
+  }
+}

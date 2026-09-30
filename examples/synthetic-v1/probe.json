@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "assay_id": "assay-1",
+  "prompt_version": "assay-1-v1",
+  "response_policy": "text-sequential-confirm-blank-v1",
+  "history_version": "history-v1",
+  "prompts": [
+    "Summarize the route.",
+    "Describe the different zones you remember along the route.",
+    "Describe key moments you remember from your drives.",
+    "Describe turn-by-turn directions to help a relief driver fill in for you."
+  ],
+  "target_refs": []
+}

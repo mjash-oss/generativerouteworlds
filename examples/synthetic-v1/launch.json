@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "study_day_ordinal": 1,
+  "dummy_profile": "QA-001",
+  "day_id": "day-001",
+  "session_id": "session-001",
+  "content_slot": "slot-001",
+  "direction": 0,
+  "mode": 0,
+  "resume": false,
+  "test_driver": false,
+  "smoke": false,
+  "qa_rerun_reason": "",
+  "operator_override_reason": "",
+  "resolved_precedence": "configured-local-defaults < JSON < explicit --qa-* CLI",
+  "applied_overrides": []
+}

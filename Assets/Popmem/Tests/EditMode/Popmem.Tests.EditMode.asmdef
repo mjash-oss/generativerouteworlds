@@ -1,0 +1,22 @@
+{
+  "name": "Popmem.Tests.EditMode",
+  "references": [
+    "Popmem.Domain",
+    "Popmem.Application"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "autoReferenced": false,
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "Newtonsoft.Json.dll",
+    "nunit.framework.dll"
+  ],
+  "defineConstraints": [],
+  "versionDefines": []
+}

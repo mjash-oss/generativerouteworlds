@@ -1,0 +1,402 @@
+{
+  "schema_version": 1,
+  "world_id": "compact-world-v1",
+  "world_version": "1",
+  "scene_ref": "Assets/Popmem/Scenes/Fixture.unity",
+  "scene_sha256": "07250f566c7e80beb802571cca12b6772e8521c99e430451f58e7ea133f08db3",
+  "route_id": "route-ab",
+  "catalogue_version": "placeholder-catalogue-v1",
+  "envelope_version": "appearance-envelope-qa-v1",
+  "load_metadata": "fixed-authored-native-fixture;not-procedural",
+  "route_length_m": 120,
+  "canonical_direction": 0,
+  "nodes": [
+    {
+      "id": "a",
+      "pose": {
+        "x_m": 0,
+        "y_m": 0,
+        "z_m": 0,
+        "yaw_deg": 0
+      }
+    },
+    {
+      "id": "j",
+      "pose": {
+        "x_m": 0,
+        "y_m": 0,
+        "z_m": 40,
+        "yaw_deg": 0
+      }
+    },
+    {
+      "id": "k",
+      "pose": {
+        "x_m": 20,
+        "y_m": 0,
+        "z_m": 40,
+        "yaw_deg": 0
+      }
+    },
+    {
+      "id": "b",
+      "pose": {
+        "x_m": 20,
+        "y_m": 0,
+        "z_m": 100,
+        "yaw_deg": 0
+      }
+    },
+    {
+      "id": "wrong",
+      "pose": {
+        "x_m": -20,
+        "y_m": 0,
+        "z_m": 40,
+        "yaw_deg": 0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e0",
+      "from": "a",
+      "to": "j",
+      "surface": "asphalt-qa",
+      "prescribed": true,
+      "canonical_start_s_m": 0,
+      "canonical_end_s_m": 40,
+      "length_m": 40,
+      "speed_limit_mps": 8
+    },
+    {
+      "id": "e1",
+      "from": "j",
+      "to": "k",
+      "surface": "asphalt-qa",
+      "prescribed": true,
+      "canonical_start_s_m": 40,
+      "canonical_end_s_m": 60,
+      "length_m": 20,
+      "speed_limit_mps": 8
+    },
+    {
+      "id": "e2",
+      "from": "k",
+      "to": "b",
+      "surface": "asphalt-qa",
+      "prescribed": true,
+      "canonical_start_s_m": 60,
+      "canonical_end_s_m": 120,
+      "length_m": 60,
+      "speed_limit_mps": 8
+    },
+    {
+      "id": "e0r",
+      "from": "j",
+      "to": "a",
+      "surface": "asphalt-qa",
+      "prescribed": true,
+      "canonical_start_s_m": 40,
+      "canonical_end_s_m": 0,
+      "length_m": 40,
+      "speed_limit_mps": 8
+    },
+    {
+      "id": "e1r",
+      "from": "k",
+      "to": "j",
+      "surface": "asphalt-qa",
+      "prescribed": true,
+      "canonical_start_s_m": 60,
+      "canonical_end_s_m": 40,
+      "length_m": 20,
+      "speed_limit_mps": 8
+    },
+    {
+      "id": "e2r",
+      "from": "b",
+      "to": "k",
+      "surface": "asphalt-qa",
+      "prescribed": true,
+      "canonical_start_s_m": 120,
+      "canonical_end_s_m": 60,
+      "length_m": 60,
+      "speed_limit_mps": 8
+    },
+    {
+      "id": "branch",
+      "from": "j",
+      "to": "wrong",
+      "surface": "asphalt-qa",
+      "prescribed": false,
+      "canonical_start_s_m": 40,
+      "canonical_end_s_m": 40,
+      "length_m": 20,
+      "speed_limit_mps": 8
+    },
+    {
+      "id": "branch-r",
+      "from": "wrong",
+      "to": "j",
+      "surface": "asphalt-qa",
+      "prescribed": false,
+      "canonical_start_s_m": 40,
+      "canonical_end_s_m": 40,
+      "length_m": 20,
+      "speed_limit_mps": 8
+    }
+  ],
+  "prescribed_edges": [
+    "e0",
+    "e1",
+    "e2"
+  ],
+  "zones": [
+    {
+      "id": "zone-industrial",
+      "class_id": "industrial",
+      "prior_id": "industrial-prior",
+      "spatial_reference": "canonical-route-metres",
+      "start_s_m": 0,
+      "end_s_m": 40,
+      "passage_ids": [
+        "passage-1"
+      ]
+    },
+    {
+      "id": "zone-commercial",
+      "class_id": "commercial",
+      "prior_id": "commercial-prior",
+      "spatial_reference": "canonical-route-metres",
+      "start_s_m": 40,
+      "end_s_m": 80,
+      "passage_ids": [
+        "passage-1",
+        "passage-2"
+      ]
+    },
+    {
+      "id": "zone-residential",
+      "class_id": "residential",
+      "prior_id": "residential-prior",
+      "spatial_reference": "canonical-route-metres",
+      "start_s_m": 80,
+      "end_s_m": 120,
+      "passage_ids": [
+        "passage-2"
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "id": "passage-1",
+      "dimension": "class-mixture",
+      "a_zone": "zone-industrial",
+      "b_zone": "zone-commercial",
+      "adapter_id": "fixture-context-v1",
+      "a": 0,
+      "b": 1,
+      "midpoint": 40,
+      "width": 10,
+      "function": 1,
+      "clock": 0,
+      "width_units": "m",
+      "width_definition": "full-linear-ramp"
+    },
+    {
+      "id": "passage-2",
+      "dimension": "class-mixture",
+      "a_zone": "zone-commercial",
+      "b_zone": "zone-residential",
+      "adapter_id": "fixture-context-v1",
+      "a": 0,
+      "b": 1,
+      "midpoint": 80,
+      "width": 10,
+      "function": 1,
+      "clock": 0,
+      "width_units": "m",
+      "width_definition": "full-linear-ramp"
+    }
+  ],
+  "priors": [
+    {
+      "id": "industrial-prior",
+      "class_ids": [
+        "industrial",
+        "commercial",
+        "residential"
+      ],
+      "probabilities": [
+        0.7,
+        0.2,
+        0.1
+      ],
+      "encounter_model": "fixed-candidates-v1",
+      "encounter_units": "candidates-per-drive",
+      "candidate_count": 6
+    },
+    {
+      "id": "commercial-prior",
+      "class_ids": [
+        "industrial",
+        "commercial",
+        "residential"
+      ],
+      "probabilities": [
+        0.15,
+        0.7,
+        0.15
+      ],
+      "encounter_model": "fixed-candidates-v1",
+      "encounter_units": "candidates-per-drive",
+      "candidate_count": 6
+    },
+    {
+      "id": "residential-prior",
+      "class_ids": [
+        "industrial",
+        "commercial",
+        "residential"
+      ],
+      "probabilities": [
+        0.1,
+        0.2,
+        0.7
+      ],
+      "encounter_model": "fixed-candidates-v1",
+      "encounter_units": "candidates-per-drive",
+      "candidate_count": 6
+    }
+  ],
+  "object_sites": [
+    {
+      "id": "site-0",
+      "s_m": 15,
+      "pose": {
+        "x_m": -5,
+        "y_m": 0,
+        "z_m": 15,
+        "yaw_deg": 0
+      }
+    },
+    {
+      "id": "site-1",
+      "s_m": 35,
+      "pose": {
+        "x_m": -5,
+        "y_m": 0,
+        "z_m": 35,
+        "yaw_deg": 0
+      }
+    },
+    {
+      "id": "site-2",
+      "s_m": 55,
+      "pose": {
+        "x_m": 15,
+        "y_m": 0,
+        "z_m": 45,
+        "yaw_deg": 90
+      }
+    },
+    {
+      "id": "site-3",
+      "s_m": 75,
+      "pose": {
+        "x_m": 15,
+        "y_m": 0,
+        "z_m": 55,
+        "yaw_deg": 0
+      }
+    },
+    {
+      "id": "site-4",
+      "s_m": 95,
+      "pose": {
+        "x_m": 15,
+        "y_m": 0,
+        "z_m": 75,
+        "yaw_deg": 0
+      }
+    },
+    {
+      "id": "site-5",
+      "s_m": 110,
+      "pose": {
+        "x_m": 15,
+        "y_m": 0,
+        "z_m": 90,
+        "yaw_deg": 0
+      }
+    }
+  ],
+  "event_sites": [
+    {
+      "id": "event-site",
+      "s_m": 90,
+      "pose": {
+        "x_m": 25,
+        "y_m": 0,
+        "z_m": 70,
+        "yaw_deg": 0
+      }
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "safe-0",
+      "s_m": 0,
+      "pose": {
+        "x_m": 0,
+        "y_m": 0,
+        "z_m": 0,
+        "yaw_deg": 0
+      }
+    },
+    {
+      "id": "safe-1",
+      "s_m": 30,
+      "pose": {
+        "x_m": 0,
+        "y_m": 0,
+        "z_m": 30,
+        "yaw_deg": 0
+      }
+    },
+    {
+      "id": "safe-2",
+      "s_m": 70,
+      "pose": {
+        "x_m": 20,
+        "y_m": 0,
+        "z_m": 50,
+        "yaw_deg": 0
+      }
+    },
+    {
+      "id": "safe-3",
+      "s_m": 115,
+      "pose": {
+        "x_m": 20,
+        "y_m": 0,
+        "z_m": 95,
+        "yaw_deg": 0
+      }
+    },
+    {
+      "id": "safe-4",
+      "s_m": 120,
+      "pose": {
+        "x_m": 20,
+        "y_m": 0,
+        "z_m": 100,
+        "yaw_deg": 0
+      }
+    }
+  ],
+  "controls": [
+    "control-00"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "payload_id": "result-run-example-authored-0001",
+  "payload_sha256": "9f6ca04cc31fc0925ba16406f42def5f493611969f1a71a88410bf1b9b459ea1",
+  "payload": {
+    "id": "result-run-example-authored-0001",
+    "sha256": "9f6ca04cc31fc0925ba16406f42def5f493611969f1a71a88410bf1b9b459ea1",
+    "kind": "payload"
+  },
+  "state": 2,
+  "attempts": [
+    {
+      "ordinal": 1,
+      "started_utc": "2026-09-08T12:00:19.0000000+00:00",
+      "completed_utc": "2026-09-08T12:00:20.0000000+00:00",
+      "result": "acknowledged-simulated",
+      "simulated": true
+    }
+  ],
+  "receipt": {
+    "payload_id": "result-run-example-authored-0001",
+    "payload_sha256": "9f6ca04cc31fc0925ba16406f42def5f493611969f1a71a88410bf1b9b459ea1",
+    "receipt_id": "9707d6778933248d7c0d0ba29ec8e49265e7af6aa3dc81d263ee92fdf3ec1f73",
+    "status": "accepted",
+    "simulated": true
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "study_day_ordinal": 1,
+  "day_id": "day-001",
+  "world_id": "compact-world-v1",
+  "time_label": "daylight-qa",
+  "context_label": "clear-qa",
+  "day_root": "449deaf0e2d2fa733b3127ff9ecde58fc43354d349b10c173d4825a1d1065ad4",
+  "global_traffic_factor": 1,
+  "global_activity_factor": 1,
+  "zone_factors": [
+    {
+      "zone_id": "zone-industrial",
+      "traffic": 1,
+      "activity": 1
+    },
+    {
+      "zone_id": "zone-commercial",
+      "traffic": 1,
+      "activity": 1
+    },
+    {
+      "zone_id": "zone-residential",
+      "traffic": 1,
+      "activity": 1
+    }
+  ],
+  "distribution_ids": [
+    "industrial-prior",
+    "commercial-prior",
+    "residential-prior"
+  ]
+}

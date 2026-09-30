@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "alias_nonce": 0,
+  "participant_key": "cfd3bc90f47689cfae3b475c3bf75225e095225199261135546a95fc5682a67e",
+  "display_code": "699752911",
+  "alias": "QA-Finch-f71093a9",
+  "identity_kind": "DUMMY-NOT-AUTHENTICATION",
+  "earnings": [
+    {
+      "run_id": "run-example-authored-0001",
+      "study_session_key": "334f18257e08502b9c0e68ae5915cc916d828372f62c8730f981e034783f8dc3",
+      "content_id": "13e326011049e9cf522060bda1e2848bdc7830e4ebde2a1f3bd170b4569812c8",
+      "amount_cents": 15000
+    }
+  ],
+  "completed_run_ids": [
+    "run-example-authored-0001"
+  ],
+  "completed_study_sessions": [
+    "334f18257e08502b9c0e68ae5915cc916d828372f62c8730f981e034783f8dc3"
+  ],
+  "history": [
+    {
+      "run_id": "run-example-authored-0001",
+      "day_id": "day-001",
+      "session_id": "session-001",
+      "content_id": "13e326011049e9cf522060bda1e2848bdc7830e4ebde2a1f3bd170b4569812c8",
+      "outcome": "completed",
+      "mode": 0,
+      "counts_as_study_session": true
+    }
+  ],
+  "days": [
+    {
+      "day_id": "day-001",
+      "world_id": "compact-world-v1",
+      "day_sha256": "307ca61f4447dadb17872e26b3b1f80153ce0421c065cb3738bccd7ed20f1eb0",
+      "study_day_ordinal": 1
+    }
+  ],
+  "challenge_unlocked": true,
+  "last_checkpoint_ref": "profile-journal",
+  "construction": {
+    "identity_id": "construction-qa",
+    "event_class": "construction",
+    "last_day_ordinal": 1,
+    "stage": 1
+  }
+}

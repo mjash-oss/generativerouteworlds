@@ -1,0 +1,132 @@
+[
+  {
+    "name": "object-00/class",
+    "key": "7683131dc6b9f1bf120e26a464bb2ffc6df29f056a1700c2e00a29f347b95b85",
+    "draw": 0.46293754078826743
+  },
+  {
+    "name": "object-00/appearance/u",
+    "key": "777f0ed6afa2ee59398004e13f596654332f4ca355278827a5e93356da3c9665",
+    "draw": 0.46678250066146243
+  },
+  {
+    "name": "object-00/appearance/v",
+    "key": "cf5dfa9b63b05450478366e86f67dd00b4f5634030d5b18e122ce10fcbf9c616",
+    "draw": 0.8100277547234225
+  },
+  {
+    "name": "object-00/behaviour",
+    "key": "f057ce6bbbe132c61d275bab1ca440a1e116a0cec47013ba3bdfe5a2f6f4fe5a",
+    "draw": 0.9388398182890156
+  },
+  {
+    "name": "object-01/class",
+    "key": "ecc0f5766e92b20a8698ca2fdca3ca5d74ff10109870630265ff42956db85a45",
+    "draw": 0.9248193182125515
+  },
+  {
+    "name": "object-01/appearance/u",
+    "key": "dc6a3e7c504185fdfc3aebf2859717bdd76938596def8866a0370f3c4b28ced6",
+    "draw": 0.8609961560725932
+  },
+  {
+    "name": "object-01/appearance/v",
+    "key": "93943ae8a1d25a30938575d09072ecd2542f43e4699cfbc787a42813c597290e",
+    "draw": 0.5764805620145322
+  },
+  {
+    "name": "object-01/behaviour",
+    "key": "93811d545a09082860be279599404a09044ab83b1a7df5bda399f5a5a34d450a",
+    "draw": 0.5761888819634217
+  },
+  {
+    "name": "object-02/class",
+    "key": "ac8603ce66c14950f2cb587eb19c9d3050ff95c2e4a83955df46d1a796b79aea",
+    "draw": 0.673919904604877
+  },
+  {
+    "name": "object-02/appearance/u",
+    "key": "5d454d9f17e93d6d8d0f742915211d9305306d009ae9918a35b5cc60a2e7649a",
+    "draw": 0.3643387330447795
+  },
+  {
+    "name": "object-02/appearance/v",
+    "key": "70301ea32d9e2444206d38d1bae5912824afcced5ae6f55ec6a104c6883f55ae",
+    "draw": 0.4382342480072272
+  },
+  {
+    "name": "object-02/behaviour",
+    "key": "714e1d2008b5a1d34a253c8cb7e759ebf54ca90521bc37d9e962fe0bc98c93e4",
+    "draw": 0.4425981715400753
+  },
+  {
+    "name": "object-03/class",
+    "key": "13f78692179ebfb0781d479ad4170d21fc72cccc4d8e6a573a2663a8b6ba115c",
+    "draw": 0.07799569193559364
+  },
+  {
+    "name": "object-03/appearance/u",
+    "key": "455167a73170734cbd19e70c4bd2ebea3ac5bad3f604af296987b1defe0ab47e",
+    "draw": 0.27077339012015655
+  },
+  {
+    "name": "object-03/appearance/v",
+    "key": "f9b0a7d497668132a052d95ceba500336e73a95c95e355cece0e01085849b05e",
+    "draw": 0.9753518003484718
+  },
+  {
+    "name": "object-03/behaviour",
+    "key": "b292a01bbcb08232374365d46ea2c308eaf5e320459feb451abd7c6452ab45d8",
+    "draw": 0.6975498264043285
+  },
+  {
+    "name": "object-04/class",
+    "key": "1aee097d36def7accc74018c7d9915bf03ad173be899a094235af9d7d4a10168",
+    "draw": 0.10519465739241318
+  },
+  {
+    "name": "object-04/appearance/u",
+    "key": "6c9d7f3888b2389c2747beb9ef66973b99e4e5bf344002116e408adbce99b57e",
+    "draw": 0.42427821283553946
+  },
+  {
+    "name": "object-04/appearance/v",
+    "key": "bed295891d8ffe78cb28f965ae06d89ca21fc0efd4fdf71f644ed8d18d87354a",
+    "draw": 0.7454007587198815
+  },
+  {
+    "name": "object-04/behaviour",
+    "key": "d418c26c0da16a2eb4f4e22b0d93393c54c05f6bf164cfd79f26d683ff5aeec0",
+    "draw": 0.8285027993966928
+  },
+  {
+    "name": "object-05/class",
+    "key": "984ad26c655882544212eec94fbfb9afaea04c2f2e03659ff06cc6ae29222306",
+    "draw": 0.5948916926039107
+  },
+  {
+    "name": "object-05/appearance/u",
+    "key": "06fee94d8237f60cd309e329f945aa6225bdd6eb8723980cb748da2d2b035496",
+    "draw": 0.02732713835050027
+  },
+  {
+    "name": "object-05/appearance/v",
+    "key": "ce9a92b57efc6fca770886fa193ea93c52d9ddecb3baeec81862a2a87b8be5d4",
+    "draw": 0.8070460980516018
+  },
+  {
+    "name": "object-05/behaviour",
+    "key": "2a707b7430957dae360732fce030b8509cdc0f7f3bddb1f77fdedfcb1f000f34",
+    "draw": 0.1657788427988488
+  },
+  {
+    "name": "pulse-00/event",
+    "key": "efe19af97cc544a1209617ce1a1c0336dc5138cc6c9a1a2eb9712d010b3953aa",
+    "draw": 0.9370362147426663
+  },
+  {
+    "name": "control-00/signal",
+    "key": "c94d36a01b62d704acb9226b8c8c5a7e6362b3b2eda79bbce7da0da3dc7222f6",
+    "draw": 0.7863344326864408
+  }
+]
