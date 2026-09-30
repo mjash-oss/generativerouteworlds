@@ -1,0 +1,14 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Popmem/Scenes/Launch.unity
+    guid: 57cb7249c8525051b4894936b470e281
+  - enabled: 1
+    path: Assets/Popmem/Scenes/Fixture.unity
+    guid: cb2d3f869b3d5641a85549d77063a968
+  m_configObjects: {}

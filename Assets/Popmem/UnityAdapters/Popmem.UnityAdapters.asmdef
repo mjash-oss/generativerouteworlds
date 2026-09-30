@@ -1,0 +1,14 @@
+{
+  "name": "Popmem.UnityAdapters",
+  "references": [
+    "Popmem.Domain",
+    "Popmem.Application",
+    "Unity.InputSystem"
+  ],
+  "autoReferenced": true,
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "defineConstraints": [],
+  "versionDefines": []
+}

@@ -1,0 +1,6 @@
+<linker>
+  <!-- JSON field reflection: preserve DTO metadata for a later IL2CPP/iOS review. Not an iOS certification. -->
+  <assembly fullname="Popmem.Domain" preserve="all" />
+  <assembly fullname="Popmem.Application" preserve="all" />
+  <assembly fullname="Popmem.UnityAdapters" preserve="all" />
+</linker>

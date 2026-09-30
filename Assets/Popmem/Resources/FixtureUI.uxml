@@ -1,0 +1,11 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+  <ui:VisualElement name="shell" class="shell">
+    <ui:Label text="POPMEM · NATIVE UNITY QA CANDIDATE" class="brand" />
+    <ui:Label text="DUMMY QA — NOT A STUDY PLAYER" class="notice" />
+    <ui:Label text="DUMMY identity · DUMMY kinematic mover · DUMMY local transport. Not a study deployment." class="notice" />
+    <ui:Label name="status" class="status" />
+    <ui:Label name="diagnostic" class="diagnostic" />
+    <ui:ScrollView name="content" class="content" />
+    <ui:VisualElement name="actions" class="actions" />
+  </ui:VisualElement>
+</ui:UXML>

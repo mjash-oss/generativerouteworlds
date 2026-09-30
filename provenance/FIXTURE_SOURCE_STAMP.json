@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "algorithm": "SHA256 of ordinal-sorted (BE32 UTF8 name length,name bytes,BE32 content length,raw content bytes) tuples",
+  "scope": "authored fixture source identity, not imported scene binary, pixels or physics",
+  "scene_sha256": "07250f566c7e80beb802571cca12b6772e8521c99e430451f58e7ea133f08db3",
+  "files": [
+    {
+      "path": "Assets/Popmem/Domain/Determinism.cs",
+      "sha256": "f9e696da62c8cc6cb0db1673bef5280eaf164fa71078b822e59ea988f6cd9370",
+      "bytes": 10078
+    },
+    {
+      "path": "Assets/Popmem/Domain/FixtureWorld.cs",
+      "sha256": "72fe1a9d0428403f6c933bc19d4f91dd0dfdaed6fab24ed8d1bf676b034bd34e",
+      "bytes": 8852
+    },
+    {
+      "path": "Assets/Popmem/Resources/FixtureInput.inputactions",
+      "sha256": "68607b1a74e33c947d4fb667f269732f7c35e8fb958363c8a7c1b8f522a18bf6",
+      "bytes": 9452
+    },
+    {
+      "path": "Assets/Popmem/Resources/FixtureTheme.tss",
+      "sha256": "682e2b1c6cc1d6e332c15f56c840f7d8282cb1e5bc627eb6664580352a752fda",
+      "bytes": 38
+    },
+    {
+      "path": "Assets/Popmem/Resources/FixtureUI.uss",
+      "sha256": "13066e1e71aae64e101e2c49316362152946176e248a334a9c777bd761eb7d74",
+      "bytes": 912
+    },
+    {
+      "path": "Assets/Popmem/Resources/FixtureUI.uxml",
+      "sha256": "cbed7df972c96cb66d48b69556ad9e3a36d910a7a8b0f1304e95c4fa8fe7d5bc",
+      "bytes": 608
+    },
+    {
+      "path": "Assets/Popmem/Scenes/Fixture.unity",
+      "sha256": "e99707cf91c2fb808980a1067432d7ff81eb924a579c5e641e5c3f30b6bbcb35",
+      "bytes": 1337
+    },
+    {
+      "path": "Assets/Popmem/Scenes/Launch.unity",
+      "sha256": "f98c8c15016189f461d8e662bdb7fc08ddc6fa5c09eb2bc0c6859cfe5d45ff3a",
+      "bytes": 1336
+    },
+    {
+      "path": "Assets/Popmem/UnityAdapters/BootstrapRoot.cs",
+      "sha256": "36478ddf57c7d5d9e4a27f37cfecf6640cfcb24c8bdfd3269fcc628b17e6593d",
+      "bytes": 13825
+    },
+    {
+      "path": "Assets/Popmem/UnityAdapters/CubeSignalView.cs",
+      "sha256": "5228f7785195035d460b61b879fee54d45496434ac29794411e907b4ac73e4a3",
+      "bytes": 2058
+    },
+    {
+      "path": "Assets/Popmem/UnityAdapters/DummyKinematicMover.cs",
+      "sha256": "f3b44bbba3a59b8142f295315498e8eac1987a32b25bb1c4ea25834a60892a94",
+      "bytes": 2638
+    },
+    {
+      "path": "Assets/Popmem/UnityAdapters/FixedFixture.cs",
+      "sha256": "9a0ec481bf546dc81f3c83c51dee548fd97c4061735fc693e16624e04d992428",
+      "bytes": 6956
+    },
+    {
+      "path": "Assets/Popmem/UnityAdapters/FixturePresenter.cs",
+      "sha256": "74a3b99f3c217591d22e0fbc9dd0812c4992309c5a026de65f792d6f9ddf9d43",
+      "bytes": 10740
+    },
+    {
+      "path": "Assets/Popmem/UnityAdapters/IFixtureHost.cs",
+      "sha256": "b54c05e2b4e3e0eb4df0ebea53fada63173fde1cf8d7e3182b22a95af9931eb5",
+      "bytes": 617
+    },
+    {
+      "path": "Assets/Popmem/UnityAdapters/NativeInputAndMovement.cs",
+      "sha256": "d7e2a92a8e9169c270e309084d7142c4c7fe078dccc0063dd3fc9abc73e54dc7",
+      "bytes": 4461
+    },
+    {
+      "path": "Assets/Popmem/UnityAdapters/NativePulseExecutor.cs",
+      "sha256": "63c62582d93d98219a13f9b920d48c3ff1b23b86b3abd165a2d8418564156e0d",
+      "bytes": 2395
+    },
+    {
+      "path": "Assets/Popmem/UnityAdapters/NativeSceneProvider.cs",
+      "sha256": "a8df01b8fae17a79a4d1c012a2c7f235eced8992327ec540ab3a3f85885ff5a2",
+      "bytes": 2543
+    },
+    {
+      "path": "Assets/Popmem/UnityAdapters/PrimitiveObjectView.cs",
+      "sha256": "c26f6b757cbf817686599214ba8f631d0dcfb68c844eb93f83e64cb9ca027b78",
+      "bytes": 2962
+    }
+  ]
+}
