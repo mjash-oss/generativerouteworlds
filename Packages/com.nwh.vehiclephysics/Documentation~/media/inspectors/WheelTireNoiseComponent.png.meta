@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: dd222d90c7b4489184454e1d3017bb7e
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Documentation~/media/inspectors/WheelTireNoiseComponent.png
+  uploadId: 1001828

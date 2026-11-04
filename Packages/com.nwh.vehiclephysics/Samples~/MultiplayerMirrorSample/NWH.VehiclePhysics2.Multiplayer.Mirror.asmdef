@@ -1,0 +1,22 @@
+{
+    "name": "NWH.VehiclePhysics2.Multiplayer.Mirror",
+    "rootNamespace": "",
+    "references": [
+        "GUID:30817c1a0e6d646d99c048fc403f5979",
+        "GUID:72872094b21c16e48b631b2224833d49",
+        "GUID:4333e1ebda3404646a79cf687ca3e9e0",
+        "GUID:3e2671f630827a94aa2c39ff6257495a",
+        "NWH.Common"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "MIRROR"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

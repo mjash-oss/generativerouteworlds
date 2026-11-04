@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 34d49a03fec050140881c812dd669d9d
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Samples~/BaseSample/Prefabs/UI/MobileControls.prefab
+  uploadId: 1001828

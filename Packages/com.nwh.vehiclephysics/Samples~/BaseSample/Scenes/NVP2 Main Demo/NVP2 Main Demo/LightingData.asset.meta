@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: e30d5b0365a694b42a3db7681251af89
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 112000000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Samples~/BaseSample/Scenes/NVP2 Main Demo/NVP2 Main Demo/LightingData.asset
+  uploadId: 1001828

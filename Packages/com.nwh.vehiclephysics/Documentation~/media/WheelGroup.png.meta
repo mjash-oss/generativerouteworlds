@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: b11b346813c1d4cda8abf48a8874b402
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Documentation~/media/WheelGroup.png
+  uploadId: 1001828

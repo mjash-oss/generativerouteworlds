@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: ec707ef612184d5e9a0dfbf4bdba1e7d
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.common/Runtime/Input/InputManager/InputManagerSceneInputProvider.cs
+  uploadId: 1001828

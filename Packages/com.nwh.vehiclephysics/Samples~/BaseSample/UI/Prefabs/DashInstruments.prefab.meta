@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: a53226e859694684bb9a0d9507322c84
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Samples~/BaseSample/UI/Prefabs/DashInstruments.prefab
+  uploadId: 1001828

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 98de1e6740bf5df1b3f8c5d359d275ff
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Samples~/DirectInputFFBSample/Demo/Effects/Materials/DustCloud.mat
+  uploadId: 1001828

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: d089e6aa9f3a50d4583a8cc8961f21d9
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.wheelcontroller/Samples~/BaseSample/Vehicles/Niva/Materials/NivaMirror.mat
+  uploadId: 1001828

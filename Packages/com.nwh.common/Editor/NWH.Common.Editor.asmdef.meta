@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 4024694a8eb78ec4887a68873cb904fc
+AssemblyDefinitionImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.common/Editor/NWH.Common.Editor.asmdef
+  uploadId: 1001828

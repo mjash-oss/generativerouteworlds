@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 84d56789fed42024fa307b2d3fc8e0b7
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Samples~/BaseSample/Vehicles/Euro Truck by GR3D/Model/Mesh/Materials/Rims.mat
+  uploadId: 1001828

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 3a2bff0162180831802abaef56685e48
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.wheelcontroller/Documentation~/com.nwh.wheelcontroller.md
+  uploadId: 1001828

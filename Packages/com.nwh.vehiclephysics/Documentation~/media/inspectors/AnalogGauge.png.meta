@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 0078bbc949c03a6324c1c1c8a3d7ced2
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Documentation~/media/inspectors/AnalogGauge.png
+  uploadId: 1001828

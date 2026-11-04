@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: a86ee5b29efa6bd469292c8cfee9e315
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.wheelcontroller/Samples~/BaseSample/Scenes/WC3D Main Demo/Props/Banner/BannerStart.prefab
+  uploadId: 1001828

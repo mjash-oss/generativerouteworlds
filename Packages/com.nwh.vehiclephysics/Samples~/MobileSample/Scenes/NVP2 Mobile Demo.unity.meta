@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: f78c10fb5826d3146b8464aea6734f59
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Samples~/MobileSample/Scenes/NVP2 Mobile Demo.unity
+  uploadId: 1001828

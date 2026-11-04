@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 62554c6b97c73984f987d478c0efacd7
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.wheelcontroller/Samples~/BaseSample/Runtime/CarController.cs
+  uploadId: 1001828

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 2c178b9310c7a77b581252d732c3afa0
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Documentation~/media/inspectors/AirBrakeComponent.png
+  uploadId: 1001828

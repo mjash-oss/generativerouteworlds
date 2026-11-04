@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 4e7ae29368ea8ee40b1e8d99821949e7
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.wheelcontroller/Resources/Wheel Controller 3D/Defaults/DefaultFrictionPreset.asset
+  uploadId: 1001828

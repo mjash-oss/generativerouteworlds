@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f4c2140e04035f74aa0d9cece38d7128
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 4890085278179872738
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.common/Settings/NWH Lighting Settings.lighting
+  uploadId: 1001828

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 6932c911e0c82e8269e7269b5b9fb353
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Documentation~/media/inspectors/VariableCenterOfMass.png
+  uploadId: 1001828

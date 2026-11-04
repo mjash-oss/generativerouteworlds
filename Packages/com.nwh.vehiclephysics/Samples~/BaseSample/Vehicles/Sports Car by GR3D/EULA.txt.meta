@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: ade337ea0c4b3514e9b248ea456d2b60
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Samples~/BaseSample/Vehicles/Sports Car by GR3D/EULA.txt
+  uploadId: 1001828

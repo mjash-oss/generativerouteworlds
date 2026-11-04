@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f550961d8fc79d84abd7ca194acc766d
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.wheelcontroller/Runtime/Friction/TireFrictionPresets/GrassTireFrictionPreset.asset
+  uploadId: 1001828

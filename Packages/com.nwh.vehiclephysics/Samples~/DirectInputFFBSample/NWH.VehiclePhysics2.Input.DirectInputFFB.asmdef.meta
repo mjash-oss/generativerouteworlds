@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: c3d4e5f678901234567890abcdef0123
+AssemblyDefinitionImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Samples~/DirectInputFFBSample/NWH.VehiclePhysics2.Input.DirectInputFFB.asmdef
+  uploadId: 1001828

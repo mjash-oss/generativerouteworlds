@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 39bc37ac7e205400f584d4bb36677a1e
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Documentation~/media/inspectors/DashLight.png
+  uploadId: 1001828

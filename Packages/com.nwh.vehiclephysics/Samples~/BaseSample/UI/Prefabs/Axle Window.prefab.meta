@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 36c01eeb9c0a598498406cff7cbe245f
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Samples~/BaseSample/UI/Prefabs/Axle Window.prefab
+  uploadId: 1001828

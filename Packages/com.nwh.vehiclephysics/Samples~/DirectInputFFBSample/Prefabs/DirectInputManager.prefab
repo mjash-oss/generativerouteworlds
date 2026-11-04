@@ -1,0 +1,159 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6778108766264287452
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1272363282436086566}
+  - component: {fileID: 6476604806066252833}
+  m_Layer: 0
+  m_Name: DirectInputManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1272363282436086566
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6778108766264287452}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.27199793, y: 4.311024, z: -8.02736}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6476604806066252833
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6778108766264287452}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a19f2c57d61c4cb58bc176c94ad7c9e4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  ffbDeviceSearchTerm: 
+  realTimeDirectInputManagerLogs: 0
+  FFBDeviceName: 
+  FFBDeviceSerial: 
+  inputMappings:
+  - mappingName: shiftUpButton
+    deviceName: 
+    _inputName: 
+    currentValue: 0
+    inverted: 0
+  - mappingName: shiftDownButton
+    deviceName: 
+    _inputName: 
+    currentValue: 0
+    inverted: 0
+  - mappingName: shiftIntoReverseButton
+    deviceName: 
+    _inputName: 
+    currentValue: 0
+    inverted: 0
+  - mappingName: shiftInto1stButton
+    deviceName: 
+    _inputName: 
+    currentValue: 0
+    inverted: 0
+  - mappingName: shiftInto2ndButton
+    deviceName: 
+    _inputName: 
+    currentValue: 0
+    inverted: 0
+  - mappingName: shiftInto3rdButton
+    deviceName: 
+    _inputName: 
+    currentValue: 0
+    inverted: 0
+  - mappingName: shiftInto4thButton
+    deviceName: 
+    _inputName: 
+    currentValue: 0
+    inverted: 0
+  - mappingName: shiftInto5thButton
+    deviceName: 
+    _inputName: 
+    currentValue: 0
+    inverted: 0
+  - mappingName: shiftInto6thButton
+    deviceName: 
+    _inputName: 
+    currentValue: 0
+    inverted: 0
+  - mappingName: shiftInto7thButton
+    deviceName: 
+    _inputName: 
+    currentValue: 0
+    inverted: 0
+  - mappingName: throttle
+    deviceName: 
+    _inputName: 
+    currentValue: 0
+    inverted: 1
+  - mappingName: brake
+    deviceName: 
+    _inputName: 
+    currentValue: 0
+    inverted: 1
+  - mappingName: clutch
+    deviceName: 
+    _inputName: 
+    currentValue: 0
+    inverted: 1
+  - mappingName: handbrake
+    deviceName: 
+    _inputName: 
+    currentValue: 0
+    inverted: 1
+  fFBDeviceNumber: 0
+  ConstantForceEnabled: 0
+  ConstantForceMagnitude: 0
+  DamperForceEnabled: 0
+  DamperMagnitude: 0
+  FrictionForceEnabled: 0
+  FrictionMagnitude: 0
+  InertiaForceEnabled: 0
+  InertiaMagnitude: 0
+  SpringForceEnabled: 0
+  SpringDeadband: 0
+  SpringOffset: 0
+  SpringCoefficient: 0
+  SpringSaturation: 0
+  SineForceEnabled: 0
+  SineMagnitude: 0
+  SinePeriod: 30000
+  SquareForceEnabled: 0
+  SquareMagnitude: 0
+  SquarePeriod: 30000
+  TriangleForceEnabled: 0
+  TriangleMagnitude: 0
+  TrianglePeriod: 30000
+  SawtoothUpForceEnabled: 0
+  SawtoothUpMagnitude: 0
+  SawtoothUpPeriod: 30000
+  SawtoothDownForceEnabled: 0
+  SawtoothDownMagnitude: 0
+  SawtoothDownPeriod: 30000
+  RampForceEnabled: 0
+  RampStart: 0
+  RampEnd: 0
+  TestCollisionMagnitude: 5000
+  TestFrontalCollision: 0
+  TestRearCollision: 0
+  TestLeftCollision: 0
+  TestRightCollision: 0
+  useDInputManager: 1

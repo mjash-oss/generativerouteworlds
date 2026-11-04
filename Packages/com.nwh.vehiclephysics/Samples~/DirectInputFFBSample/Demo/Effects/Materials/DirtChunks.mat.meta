@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 1bf87d194b6a54e4a44f1e17b515271b
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Samples~/DirectInputFFBSample/Demo/Effects/Materials/DirtChunks.mat
+  uploadId: 1001828

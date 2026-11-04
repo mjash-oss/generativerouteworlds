@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 0359bfd43dd370a4ba5a68645b44dc7a
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Samples~/MobileSample/Prefabs/MobileInputCanvas.prefab
+  uploadId: 1001828

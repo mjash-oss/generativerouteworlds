@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c7e8d482a1b3f994d8d941f26b3da76d
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Resources/NWH Vehicle Physics 2/Defaults/Materials/DefaultSkidmarkMaterial.mat
+  uploadId: 1001828

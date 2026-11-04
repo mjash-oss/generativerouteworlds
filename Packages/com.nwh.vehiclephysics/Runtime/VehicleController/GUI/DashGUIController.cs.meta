@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: f11649e2245d7a74f9647af089c86d5c
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Runtime/VehicleController/GUI/DashGUIController.cs
+  uploadId: 1001828

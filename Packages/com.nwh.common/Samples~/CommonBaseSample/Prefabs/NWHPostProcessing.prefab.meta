@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: c5acade8af31b87cebdb53b16767d0c2
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.common/Samples~/CommonBaseSample/Prefabs/NWHPostProcessing.prefab
+  uploadId: 1001828

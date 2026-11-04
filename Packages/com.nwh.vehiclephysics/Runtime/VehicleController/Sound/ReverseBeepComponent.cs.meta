@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: e45a891171ef50b42a2ef898679441cb
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Runtime/VehicleController/Sound/ReverseBeepComponent.cs
+  uploadId: 1001828

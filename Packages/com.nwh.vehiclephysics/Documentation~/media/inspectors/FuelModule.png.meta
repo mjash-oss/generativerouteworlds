@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: d6085f3d09b4e860ed08695a505f4f7f
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Documentation~/media/inspectors/FuelModule.png
+  uploadId: 1001828

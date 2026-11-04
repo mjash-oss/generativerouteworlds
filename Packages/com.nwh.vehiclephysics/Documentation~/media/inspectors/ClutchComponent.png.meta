@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 4938026e07bb132ea58b0e3f41ff3d64
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Documentation~/media/inspectors/ClutchComponent.png
+  uploadId: 1001828

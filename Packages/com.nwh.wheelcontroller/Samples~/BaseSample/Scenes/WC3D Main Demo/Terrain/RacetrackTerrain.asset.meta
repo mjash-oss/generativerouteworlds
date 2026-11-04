@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: a5e766bd2687e67409c302e3b14de773
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 15600000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.wheelcontroller/Samples~/BaseSample/Scenes/WC3D Main Demo/Terrain/RacetrackTerrain.asset
+  uploadId: 1001828

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 0b263fc810e96c84093d357b14109d25
+ShaderIncludeImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Shaders/CarPaint/CarPaintDepthNormalsPass.hlsl
+  uploadId: 1001828

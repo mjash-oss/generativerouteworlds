@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: ca820032fe0ce6a459f7f54643b37ea7
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Samples~/BaseSample/Vehicles/Motorcycle/LICENSE.txt
+  uploadId: 1001828

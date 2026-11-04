@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ab72305aab026aa4583d0637f5460e21
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Samples~/BaseSample/Vehicles/Sports Car by GR3D/Model/Mesh/Materials/121013SSPC-diffuse.mat
+  uploadId: 1001828

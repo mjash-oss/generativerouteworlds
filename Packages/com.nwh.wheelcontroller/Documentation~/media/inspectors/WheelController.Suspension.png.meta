@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: cfac6b1b3bd86cd24edb050804de3c7a
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.wheelcontroller/Documentation~/media/inspectors/WheelController.Suspension.png
+  uploadId: 1001828

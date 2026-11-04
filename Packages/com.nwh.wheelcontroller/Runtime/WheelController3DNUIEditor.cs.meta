@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 5ccedb2abe2992642b4c2b888e055ddc
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.wheelcontroller/Runtime/WheelController3DNUIEditor.cs
+  uploadId: 1001828

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 43bd16623f29bee41a80d84bacd29a7a
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Samples~/BaseSample/UI/Prefabs/SpeedGaugeAnalog.prefab
+  uploadId: 1001828

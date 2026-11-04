@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 4284fa72efca94c47b88c457dd761d87
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.common/Samples~/CommonBaseSample/PostProcessing/MobilePostProcessing.asset
+  uploadId: 1001828

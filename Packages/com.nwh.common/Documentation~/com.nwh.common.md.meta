@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 7b319a5b80c5cb65d70a4b3af400a2e4
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.common/Documentation~/com.nwh.common.md
+  uploadId: 1001828

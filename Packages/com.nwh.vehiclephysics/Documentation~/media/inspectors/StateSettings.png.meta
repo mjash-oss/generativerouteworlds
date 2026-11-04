@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 16b1f08c0f6799e1936f9fa78592589b
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Documentation~/media/inspectors/StateSettings.png
+  uploadId: 1001828

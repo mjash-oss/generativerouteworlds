@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 1413002117bd235418f4501ed82b780d
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Samples~/BaseSample/Vehicles/Sports Car by GR3D/Model/Materials/Brake Material.mat
+  uploadId: 1001828

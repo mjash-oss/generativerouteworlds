@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 943beae85c8af344e9eec74352b3447c
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Samples~/DirectInputFFBSample/Prefabs/DirectInputManager.prefab
+  uploadId: 1001828

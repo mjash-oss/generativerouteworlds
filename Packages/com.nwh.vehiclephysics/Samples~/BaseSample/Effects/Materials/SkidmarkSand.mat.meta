@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 449bf69ad657ea4429f852bc77906eee
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Samples~/BaseSample/Effects/Materials/SkidmarkSand.mat
+  uploadId: 1001828

@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: d3f18871fdda66a4184c50c80300166b
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Samples~/BaseSample/Effects/Shaders/SkidmarkVertexColor.shader
+  uploadId: 1001828

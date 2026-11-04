@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 4a140e95c3d8b89469c48db9751d3d4a
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Samples~/BaseSample/Scenes/NVP2 Main Demo/Props/Banner/Materials/NVP2Mat.mat
+  uploadId: 1001828

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 64f7271d9528e8f4da45511508f0c9b7
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Samples~/BaseSample/Vehicles/Euro Truck by GR3D/Model/Mesh/Materials/010416TRUK-glass.mat
+  uploadId: 1001828

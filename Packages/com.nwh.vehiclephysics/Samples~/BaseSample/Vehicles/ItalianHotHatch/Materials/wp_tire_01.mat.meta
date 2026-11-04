@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 2f7a100b85b37444a97836cbfbbe16c7
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Samples~/BaseSample/Vehicles/ItalianHotHatch/Materials/wp_tire_01.mat
+  uploadId: 1001828

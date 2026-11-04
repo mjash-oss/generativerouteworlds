@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 5ebe3a2afe3da52479d581dd9c3b2943
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Samples~/MultiplayerPUN2Sample/Scenes/PUN2DemoScene/LightingData.asset
+  uploadId: 1001828

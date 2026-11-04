@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: a51f3d87ebec651429e285bdc78ce2fc
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 4300000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.wheelcontroller/Samples~/BaseSample/Scenes/WC3D Main Demo/Props/ProBuilder/Arch (6).asset
+  uploadId: 1001828

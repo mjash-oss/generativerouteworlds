@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: a0b6a981c7e578a3c7bee3424b4f2292
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.wheelcontroller/Documentation~/media/inspectors/CarController.png
+  uploadId: 1001828

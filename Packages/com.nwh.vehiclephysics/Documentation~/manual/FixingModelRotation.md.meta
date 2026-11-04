@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 657494f715fa7ebe9453ac5228a85e00
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Documentation~/manual/FixingModelRotation.md
+  uploadId: 1001828

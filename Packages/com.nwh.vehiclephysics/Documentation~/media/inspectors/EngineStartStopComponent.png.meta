@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: ce203286e774be729ec2d7e47deaa41b
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Documentation~/media/inspectors/EngineStartStopComponent.png
+  uploadId: 1001828

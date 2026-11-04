@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: c4e4672df1c85e34ba3449e81e3cc660
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Samples~/BaseSample/UI/Prefabs/Dash Lights.prefab
+  uploadId: 1001828

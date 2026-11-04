@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 2c5b2804f2d1a16b7cd069f6ad181fa3
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Documentation~/media/inspectors/SurfaceMap.png
+  uploadId: 1001828

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 2ee47028e641360c38ee723f06db6716
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Documentation~/media/inspectors/ESCModule.png
+  uploadId: 1001828

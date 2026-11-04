@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: fa9e62063882bfd4db017f6b01e57926
+ShaderIncludeImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Shaders/CarPaint/CarPaintInput.hlsl
+  uploadId: 1001828

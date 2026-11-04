@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: bfddf17b09ed0334d9129a772d5b4798
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Samples~/BaseSample/Vehicles/ItalianHotHatch/License.txt
+  uploadId: 1001828

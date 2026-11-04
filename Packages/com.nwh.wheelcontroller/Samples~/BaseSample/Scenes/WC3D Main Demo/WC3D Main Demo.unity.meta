@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: b44e8225050a1c045b4ccbede139ae8d
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.wheelcontroller/Samples~/BaseSample/Scenes/WC3D Main Demo/WC3D Main Demo.unity
+  uploadId: 1001828

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 9a09c714107a4ce4db334cd04bf6d9df
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Samples~/BaseSample/Effects/Prefabs/SurfaceChunks.prefab
+  uploadId: 1001828

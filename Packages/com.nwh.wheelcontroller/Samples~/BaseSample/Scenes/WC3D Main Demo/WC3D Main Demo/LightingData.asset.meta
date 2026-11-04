@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 8f82376dcf6bb534ba8e64b60774a245
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.wheelcontroller/Samples~/BaseSample/Scenes/WC3D Main Demo/WC3D Main Demo/LightingData.asset
+  uploadId: 1001828

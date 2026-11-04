@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 948ffb1a8fab4d7da3ac7d69722e4b15
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Samples~/MultiplayerPUN2Sample/Editor/PhotonMultiplayerVehicleEditor.cs
+  uploadId: 1001828

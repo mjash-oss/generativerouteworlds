@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 7acbc214ac73e31d51c16815b032dc1a
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Documentation~/media/inspectors/CrashComponent.png
+  uploadId: 1001828

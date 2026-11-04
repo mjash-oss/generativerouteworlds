@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 4e850a0c9ef81354aabcf41b804120c3
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Samples~/BaseSample/Vehicles/Sports Car by GR3D/Model/Mesh/Materials/121013SSPC-HD-wheelrim.mat
+  uploadId: 1001828

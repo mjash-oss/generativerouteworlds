@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 83a085fedd7203f41b6778f59b46763a
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 368
+  packageName: Playmaker
+  packageVersion: 1.9.12f1
+  assetPath: Assets/PlayMaker/Editor/Install/Playmaker.1.9.12.unitypackage
+  uploadId: 1019958

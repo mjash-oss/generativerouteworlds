@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: f599c4ec4ab4bb05f47c3a23c030ad98
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Documentation~/media/inspectors/DifferentialComponent.png
+  uploadId: 1001828

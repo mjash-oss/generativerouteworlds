@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: dd908c0f310029840a42f8e0e8e749e5
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Samples~/BaseSample/Scenes/TestScenes/PerformanceTest.unity
+  uploadId: 1001828

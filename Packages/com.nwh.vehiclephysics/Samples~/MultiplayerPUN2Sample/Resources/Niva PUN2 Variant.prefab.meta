@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: aa8e3deb03d8e144282569924dfdc4a4
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Samples~/MultiplayerPUN2Sample/Resources/Niva PUN2 Variant.prefab
+  uploadId: 1001828

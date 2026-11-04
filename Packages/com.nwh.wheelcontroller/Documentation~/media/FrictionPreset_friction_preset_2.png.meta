@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 847f8953772ed73d662d0ba826b89bfd
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.wheelcontroller/Documentation~/media/FrictionPreset_friction_preset_2.png
+  uploadId: 1001828

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: ddc329bc27d6b6b49a9d0f4eb6cdb6fb
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Samples~/BaseSample/Effects/Prefabs/ExhaustSmoke.prefab
+  uploadId: 1001828

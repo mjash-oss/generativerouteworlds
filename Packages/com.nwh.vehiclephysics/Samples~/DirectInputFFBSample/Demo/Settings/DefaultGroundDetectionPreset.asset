@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6a39bbda4e95d74da85266fbed40e9b, type: 3}
+  m_Name: DefaultGroundDetectionPreset
+  m_EditorClassIdentifier: 
+  chunkPrefab: {fileID: 1980262531956446, guid: d6e80be7b2145df792a91cdbcdc8194c, type: 3}
+  fallbackSurfacePreset: {fileID: 11400000, guid: 0034e30d3bdd57a2ac59b327d9436b9a, type: 2}
+  particlePrefab: {fileID: 1980262531956446, guid: 7232688363805ebbb52ae239d632aeb9, type: 3}
+  surfaceMaps: []

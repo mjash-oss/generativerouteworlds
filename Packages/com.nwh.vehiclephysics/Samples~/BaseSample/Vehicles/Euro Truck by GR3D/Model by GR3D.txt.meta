@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: e737b33b06dfc174bb9f3c21f5a64d94
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Samples~/BaseSample/Vehicles/Euro Truck by GR3D/Model by GR3D.txt
+  uploadId: 1001828

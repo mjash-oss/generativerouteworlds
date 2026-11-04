@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: ea18bb4889b44f284fe0fa4308edf474
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Documentation~/media/inspectors/CameraMouseDrag.png
+  uploadId: 1001828

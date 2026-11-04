@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: d43fdf76272def940b878508ff66406c
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Samples~/BaseSample/Effects/Prefabs/SurfaceDust.prefab
+  uploadId: 1001828

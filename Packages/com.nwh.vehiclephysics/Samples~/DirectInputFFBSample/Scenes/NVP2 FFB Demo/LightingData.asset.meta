@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 6c9c50cf8000f85479716939b68ae52f
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 112000000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Samples~/DirectInputFFBSample/Scenes/NVP2 FFB Demo/LightingData.asset
+  uploadId: 1001828

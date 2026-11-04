@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: ad3b34b5822c21ddc41290a6f455b378
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.common/Documentation~/manual/VehicleChanger.md
+  uploadId: 1001828

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: e19228cb9b35567b67d095bd8644a0c5
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Documentation~/manual/FrictionPreset.md
+  uploadId: 1001828

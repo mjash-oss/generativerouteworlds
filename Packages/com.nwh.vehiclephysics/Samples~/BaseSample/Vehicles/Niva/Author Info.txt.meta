@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: b48b994cbddc5c847aeca7e45f3c59ed
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Samples~/BaseSample/Vehicles/Niva/Author Info.txt
+  uploadId: 1001828

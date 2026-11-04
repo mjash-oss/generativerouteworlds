@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 7e9bde8f283b5ad42a5d8435e79f957e
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.common/Samples~/CommonBaseSample/Vegetation/Trees/Tree 1.prefab
+  uploadId: 1001828

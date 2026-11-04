@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: dc167995f96f61bc002b71c71cf84f57
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Documentation~/media/inspectors/TransmissionComponent.png
+  uploadId: 1001828

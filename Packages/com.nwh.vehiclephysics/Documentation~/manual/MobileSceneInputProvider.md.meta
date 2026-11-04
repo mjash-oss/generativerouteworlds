@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 64ffd2d2a7f24c3e20124600aa1f59c9
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Documentation~/manual/MobileSceneInputProvider.md
+  uploadId: 1001828

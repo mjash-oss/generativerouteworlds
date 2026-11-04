@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: dd89666ceb7046a4c82b84db0b01b1ce
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Runtime/VehicleController/Modules/Rigging/RiggingModule.cs
+  uploadId: 1001828

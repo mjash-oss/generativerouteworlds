@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 0034e30d3bdd57a2ac59b327d9436b9a
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Samples~/DirectInputFFBSample/Demo/Settings/AsphaltSurfacePreset.asset
+  uploadId: 1001828

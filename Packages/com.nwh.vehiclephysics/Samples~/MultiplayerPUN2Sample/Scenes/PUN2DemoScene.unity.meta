@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 1e10af451b52c1b4f969a3d9472209a2
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Samples~/MultiplayerPUN2Sample/Scenes/PUN2DemoScene.unity
+  uploadId: 1001828

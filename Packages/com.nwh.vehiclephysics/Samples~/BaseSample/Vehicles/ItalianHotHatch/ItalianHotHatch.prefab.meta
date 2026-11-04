@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: dae746e60ad7fa7499a41a66ec976871
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Samples~/BaseSample/Vehicles/ItalianHotHatch/ItalianHotHatch.prefab
+  uploadId: 1001828

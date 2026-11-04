@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 47bf5f5b4132c98b24defbc4349abf3a
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Documentation~/manual/PhotonMultiplayerVehicle.md
+  uploadId: 1001828

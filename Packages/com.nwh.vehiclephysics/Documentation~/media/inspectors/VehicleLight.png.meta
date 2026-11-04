@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 5640bba8185f8299a71c11e7c794f012
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Documentation~/media/inspectors/VehicleLight.png
+  uploadId: 1001828

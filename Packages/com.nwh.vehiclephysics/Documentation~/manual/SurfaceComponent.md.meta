@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: b2529cca28fd7dbce0c096fcac1c9db6
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Documentation~/manual/SurfaceComponent.md
+  uploadId: 1001828

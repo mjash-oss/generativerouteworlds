@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: b9465eb24478dc648854a5c68b8a936a
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Samples~/BaseSample/Scenes/TestScenes/SceneReloadTest.unity
+  uploadId: 1001828

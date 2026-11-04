@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 7a109dd03ecc7eb4391102d4ec4edfb7
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Samples~/BaseSample/Runtime/VehicleOverview/VehicleOverview.cs
+  uploadId: 1001828

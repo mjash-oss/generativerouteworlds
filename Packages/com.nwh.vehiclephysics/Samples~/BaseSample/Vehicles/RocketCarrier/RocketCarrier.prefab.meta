@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 922b25b554216dd4b962266172f6a8fc
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Samples~/BaseSample/Vehicles/RocketCarrier/RocketCarrier.prefab
+  uploadId: 1001828

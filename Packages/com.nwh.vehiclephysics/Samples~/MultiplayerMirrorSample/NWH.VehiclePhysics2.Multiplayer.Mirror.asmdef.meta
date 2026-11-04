@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: af158ab1dc5a9ad47a62116a016114f5
+AssemblyDefinitionImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Samples~/MultiplayerMirrorSample/NWH.VehiclePhysics2.Multiplayer.Mirror.asmdef
+  uploadId: 1001828

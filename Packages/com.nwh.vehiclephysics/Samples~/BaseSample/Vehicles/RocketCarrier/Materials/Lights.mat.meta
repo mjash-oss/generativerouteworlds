@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 938525ee1c127934b9c8d63c086748dc
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Samples~/BaseSample/Vehicles/RocketCarrier/Materials/Lights.mat
+  uploadId: 1001828

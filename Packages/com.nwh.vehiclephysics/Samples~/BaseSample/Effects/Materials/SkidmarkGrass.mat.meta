@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 7060dd8d1f6d6264e942d722c5352c2f
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Samples~/BaseSample/Effects/Materials/SkidmarkGrass.mat
+  uploadId: 1001828

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 355740720b9b16c1b2f43ba5f9dee3aa
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Documentation~/media/inspectors/SurfacePreset.png
+  uploadId: 1001828

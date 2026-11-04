@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: c51529b232c55d3992db3629b653aaaf
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Samples~/DirectInputFFBSample/Demo/Vehicles/Niva/Niva.prefab
+  uploadId: 1001828

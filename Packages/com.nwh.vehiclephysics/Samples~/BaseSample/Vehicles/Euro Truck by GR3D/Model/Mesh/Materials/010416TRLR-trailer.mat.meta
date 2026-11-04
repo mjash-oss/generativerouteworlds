@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 4a39c345b3e679e4e9a4f29b30e196f2
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Samples~/BaseSample/Vehicles/Euro Truck by GR3D/Model/Mesh/Materials/010416TRLR-trailer.mat
+  uploadId: 1001828

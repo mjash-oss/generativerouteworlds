@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 48d45b8ee99fa234f9ed8e36e346a98f
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Runtime/VehicleController/Modules/ModuleTemplate/ModuleTemplate.cs
+  uploadId: 1001828

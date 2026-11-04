@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 8f96b1ea086a534aee71c674046561e2
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Documentation~/manual/Multiplayer.md
+  uploadId: 1001828

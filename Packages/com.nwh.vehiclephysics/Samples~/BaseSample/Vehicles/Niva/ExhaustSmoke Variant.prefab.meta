@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: ae35797e038fbdc4cb0d40bec8d1cfee
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166252
+  packageName: NWH Vehicle Physics 2
+  packageVersion: 14.3.1
+  assetPath: Packages/com.nwh.vehiclephysics/Samples~/BaseSample/Vehicles/Niva/ExhaustSmoke Variant.prefab
+  uploadId: 1001828
