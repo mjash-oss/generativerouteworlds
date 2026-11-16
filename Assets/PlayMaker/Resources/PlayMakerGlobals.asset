@@ -13,8 +13,20 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: PlayMaker.dll::PlayMakerGlobals
   variables:
-    floatVariables: []
-    intVariables: []
+    floatVariables:
+    - useVariable: 1
+      name: carSpeed
+      tooltip: 
+      showInInspector: 0
+      networkSync: 0
+      value: 0
+    intVariables:
+    - useVariable: 1
+      name: didSpeed
+      tooltip: 
+      showInInspector: 0
+      networkSync: 0
+      value: 0
     boolVariables: []
     stringVariables: []
     vector2Variables: []
@@ -30,7 +42,7 @@ MonoBehaviour:
     enumVariables: []
     categories:
     - 
-    variableCategoryIDs: 
+    variableCategoryIDs: 0000000000000000i
   events:
   - RUN_BEGAN
   - START_RUN
@@ -39,3 +51,5 @@ MonoBehaviour:
   - enter_cones
   - enter_main_road
   - reached_police
+  - LOG_STOP
+  - STOPVIOLATION
