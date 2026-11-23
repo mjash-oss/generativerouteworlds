@@ -1,0 +1,3 @@
+<linker>
+  <assembly fullname="Popmem.Runtime.Storage" preserve="all" />
+</linker>

@@ -1,0 +1,3 @@
+<linker>
+  <assembly fullname="Popmem.Runtime.Assay" preserve="all" />
+</linker>

@@ -1,0 +1,9 @@
+{
+  "name": "Popmem.Runtime.Assay",
+  "references": ["Popmem.Runtime.Core", "Popmem.Runtime.Storage"],
+  "noEngineReferences": true,
+  "autoReferenced": true,
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": []
+}

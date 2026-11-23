@@ -1,0 +1,8 @@
+{
+  "name": "Popmem.Runtime.Report.Unity",
+  "references": ["Popmem.Runtime.Core", "Popmem.Runtime.Report"],
+  "autoReferenced": true,
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": []
+}

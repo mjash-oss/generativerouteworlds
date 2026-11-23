@@ -1,0 +1,20 @@
+{
+  "name": "Popmem.Tests.Modules.Outbox.EditMode",
+  "references": [
+    "Popmem.Runtime.Core",
+    "Popmem.Runtime.Outbox",
+    "Popmem.Runtime.Storage"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "autoReferenced": true,
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "nunit.framework.dll",
+    "Newtonsoft.Json.dll"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ]
+}

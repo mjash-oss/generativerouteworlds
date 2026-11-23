@@ -1,0 +1,20 @@
+{
+  "name": "Popmem.Tests.Modules.Assay.EditMode",
+  "references": [
+    "Popmem.Runtime.Core",
+    "Popmem.Runtime.Assay",
+    "Popmem.Runtime.Storage"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "autoReferenced": true,
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "nunit.framework.dll",
+    "Newtonsoft.Json.dll"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ]
+}

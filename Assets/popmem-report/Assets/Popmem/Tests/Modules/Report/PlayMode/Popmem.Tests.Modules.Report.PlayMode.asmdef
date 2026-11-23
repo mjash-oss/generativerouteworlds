@@ -1,0 +1,16 @@
+{
+  "name": "Popmem.Tests.Modules.Report.PlayMode",
+  "references": [
+    "Popmem.Runtime.Core",
+    "Popmem.Runtime.Report",
+    "Popmem.Runtime.Report.Unity"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "autoReferenced": false,
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "nunit.framework.dll"
+  ]
+}

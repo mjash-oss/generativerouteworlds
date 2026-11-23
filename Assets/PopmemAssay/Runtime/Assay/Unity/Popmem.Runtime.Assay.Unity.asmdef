@@ -1,0 +1,6 @@
+{
+  "name": "Popmem.Runtime.Assay.Unity",
+  "references": ["Popmem.Runtime.Core", "Popmem.Runtime.Storage", "Popmem.Runtime.Assay"],
+  "autoReferenced": true,
+  "allowUnsafeCode": false
+}

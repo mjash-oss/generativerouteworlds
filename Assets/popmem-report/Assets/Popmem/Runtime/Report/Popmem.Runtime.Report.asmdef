@@ -1,0 +1,9 @@
+{
+  "name": "Popmem.Runtime.Report",
+  "references": ["Popmem.Runtime.Core"],
+  "noEngineReferences": true,
+  "autoReferenced": true,
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": []
+}

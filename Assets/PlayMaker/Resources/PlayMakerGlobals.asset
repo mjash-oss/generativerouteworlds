@@ -53,3 +53,4 @@ MonoBehaviour:
   - reached_police
   - LOG_STOP
   - STOPVIOLATION
+  - END_RUN

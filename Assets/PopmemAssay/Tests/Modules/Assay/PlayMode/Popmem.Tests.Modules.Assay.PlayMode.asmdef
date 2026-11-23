@@ -1,0 +1,18 @@
+{
+  "name": "Popmem.Tests.Modules.Assay.PlayMode",
+  "references": [
+    "Popmem.Runtime.Core",
+    "Popmem.Runtime.Assay",
+    "Popmem.Runtime.Storage",
+    "Popmem.Runtime.Assay.Unity"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "autoReferenced": true,
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "nunit.framework.dll",
+    "Newtonsoft.Json.dll"
+  ]
+}

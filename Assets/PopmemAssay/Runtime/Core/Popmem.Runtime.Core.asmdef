@@ -1,0 +1,9 @@
+{
+  "name": "Popmem.Runtime.Core",
+  "references": [],
+  "noEngineReferences": true,
+  "autoReferenced": true,
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": []
+}

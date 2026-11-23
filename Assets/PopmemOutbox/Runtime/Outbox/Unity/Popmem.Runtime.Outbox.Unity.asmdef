@@ -1,0 +1,7 @@
+{
+  "name": "Popmem.Runtime.Outbox.Unity",
+  "references": ["Popmem.Runtime.Core", "Popmem.Runtime.Storage", "Popmem.Runtime.Outbox"],
+  "autoReferenced": true,
+  "allowUnsafeCode": false,
+  "overrideReferences": false
+}
