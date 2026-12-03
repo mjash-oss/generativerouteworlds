@@ -91,8 +91,15 @@ public sealed class OutboxHost : MonoBehaviour
                 .OrderBy(response => response.prompt_index)
                 .ToList();
 
-            if (submitted.Count == 0)
-                throw new InvalidOperationException("Snapshot contains no submitted answers.");
+            if (snapshot.prompt_index != 4 ||
+    		submitted.Count != 4 ||
+    		!submitted.Select(answer => answer.prompt_index)
+              		.SequenceEqual(new[] { 0, 1, 2, 3 }))
+		{
+    		throw new InvalidOperationException(
+        		"The assay must have four submitted responses before queueing."
+    		);
+		}
 
             var payload = new AssayResultPayload
             {
