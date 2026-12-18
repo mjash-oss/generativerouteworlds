@@ -39,4 +39,4 @@ The four memory prompts ask the player to:
 
 ## Current implementation
 
-The project is being developed in small, testable pieces. The following describes the current prototype rather than the
+The project is being developed in small, testable pieces. The following describes the current prototype rather than the completed game. 
